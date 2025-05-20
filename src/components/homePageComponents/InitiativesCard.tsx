@@ -1,0 +1,41 @@
+import React from "react"
+import { Box, Typography } from "@mui/material"
+import { colors } from "@/theme/colors"
+
+interface InitiativesCardProps {
+    icon: React.ReactNode
+    title: string
+    text: string
+}
+
+export const InitiativesCard = ({ icon, title, text }: InitiativesCardProps) => {
+    return (
+        <Box
+            sx={{
+                flex: 1,
+                height: "100%",
+                backgroundColor: colors.darkestGray,
+                border: `1.5px solid ${colors.mediumGray}`,
+                borderRadius: 2,
+                p: 3,
+                display: "flex",
+                flexDirection: "column",
+                gap: 2,
+                minHeight: 180,
+                transition: "background 0.2s",
+                "&:hover": {
+                    backgroundColor: colors.darkGray,
+                    borderColor: colors.lightGray
+                }
+            }}
+        >
+            <Box mb={2}>{icon}</Box>
+            <Typography variant="h5" component="div" gutterBottom sx={{ fontWeight: 800 }}>
+                {title}
+            </Typography>
+            <Typography variant="body1" sx={{ color: colors.lightGray }}>
+                {text}
+            </Typography>
+        </Box>
+    )
+}
