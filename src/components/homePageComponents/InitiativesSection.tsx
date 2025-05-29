@@ -1,4 +1,4 @@
-import { SectionHeading } from "../SectionHeading"
+import { SectionSubHeading } from "../SectionSubHeading"
 import { InitiativesCard } from "./InitiativesCard"
 import Grid from "@mui/material/Grid2"
 import { Box } from "@mui/material"
@@ -8,11 +8,10 @@ const PlaceholderIcon = () => <Box sx={{ width: 48, height: 48, bgcolor: "#222",
 
 export const InitiativesSection = () => {
     return (
-        <Box px={{ xs: 2, md: 6 }} py={6}>
+        <Box py={6} px={{ xs: 2 }}>
             <Grid container spacing={4}>
-                {/* First row: SectionHeading, Sisterhood, Scholarships */}
                 <Grid size={{ xs: 12, lg: 4 }}>
-                    <SectionHeading
+                    <SectionSubHeading
                         title="Our initiatives"
                         text="We're building the infrastructure for a more inclusive privacy movement—through research, mentorship, funding, visibility, and training led by and for womxn."
                         link={{ href: "#", label: "Learn more link" }}
