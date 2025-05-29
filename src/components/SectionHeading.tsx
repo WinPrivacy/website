@@ -1,26 +1,14 @@
-"use client"
-import { Typography, Box, Link as MuiLink } from "@mui/material"
+import React from "react"
+import { Typography, Stack } from "@mui/material"
 
 interface SectionHeadingProps {
     title: string
     text: string
-    link?: { href: string; label: string }
 }
 
-export const SectionHeading = ({ title, text, link }: SectionHeadingProps) => {
-    return (
-        <Box mb={4} textAlign="left">
-            <Typography variant="h4" gutterBottom textAlign="left">
-                {title}
-            </Typography>
-            <Typography variant="body1" gutterBottom textAlign="left">
-                {text}
-            </Typography>
-            {link && (
-                <MuiLink href={link.href} underline="hover" sx={{ fontSize: 20, mt: 4, display: "block" }}>
-                    {link.label}
-                </MuiLink>
-            )}
-        </Box>
-    )
-}
+export const SectionHeading: React.FC<SectionHeadingProps> = ({ title, text }) => (
+    <Stack spacing={2}>
+        <Typography variant="h3">{title}</Typography>
+        <Typography variant="body1">{text}</Typography>
+    </Stack>
+)
