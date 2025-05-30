@@ -5,6 +5,7 @@ import ClientThemeProvider from "@/components/ClientThemeProvider"
 import "./globals.css"
 import Header from "@/components/Header"
 import Footer from "@/components/Footer"
+import { Box } from "@mui/material"
 
 const geistSans = Geist({
     variable: "--font-geist-sans",
@@ -30,11 +31,19 @@ export default function RootLayout({
         <html lang="en" suppressHydrationWarning>
             <body suppressHydrationWarning className={`${tektur.className} ${cairoPlay.className} antialiased`}>
                 <ClientThemeProvider>
-                    <div className="flex flex-col min-h-screen px-2 bg-slate-900 text-slate-300">
+                    <Box
+                        sx={{
+                            display: "flex",
+                            flexDirection: "column",
+                            minHeight: "100vh",
+                            px: 2,
+                            bgcolor: "#111111"
+                        }}
+                    >
                         <Header />
                         <main className="mb-auto">{children}</main>
                         <Footer />
-                    </div>
+                    </Box>
                 </ClientThemeProvider>
             </body>
         </html>

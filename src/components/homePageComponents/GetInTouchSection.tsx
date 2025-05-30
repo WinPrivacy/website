@@ -18,7 +18,7 @@ const contacts = [
     }
 ]
 
-export default function GetInTouch() {
+export default function GetInTouchSection() {
     return (
         <Box
             sx={{
