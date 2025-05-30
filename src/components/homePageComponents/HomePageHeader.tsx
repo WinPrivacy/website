@@ -14,6 +14,7 @@ export default function HomePageHeader() {
             gap={4}
             height={{ xs: "300px", md: "570px" }}
             px={{ xs: 2 }}
+            sx={{ border: `1px solid ${colors.accentOrange}`, borderRadius: 1 }}
         >
             <Typography variant="h3" align="center" gutterBottom>
                 Privacy wasn't built with us in mind.

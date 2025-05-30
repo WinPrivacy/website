@@ -17,7 +17,7 @@ interface AlliesProps {
     allies?: Ally[]
 }
 
-export const Allies: React.FC<AlliesProps> = ({ allies = mockAllies }) => (
+export const AlliesSection: React.FC<AlliesProps> = ({ allies = mockAllies }) => (
     <Box
         sx={{
             border: `1px solid ${colors.accentOrange}`,
@@ -86,4 +86,4 @@ export const Allies: React.FC<AlliesProps> = ({ allies = mockAllies }) => (
     </Box>
 )
 
-export default Allies
+export default AlliesSection
