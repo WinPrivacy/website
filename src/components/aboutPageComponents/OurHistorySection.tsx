@@ -6,7 +6,7 @@ import Grid from "@mui/material/Grid2"
 
 import Image from "next/image"
 
-export default function OurHistory() {
+export const OurHistorySection = () => {
     return (
         <Box
             sx={{
