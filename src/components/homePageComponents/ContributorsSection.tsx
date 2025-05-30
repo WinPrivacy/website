@@ -5,7 +5,7 @@ import { SectionHeading } from "@/components/SectionHeading"
 import { TertiaryButton } from "@/components/CustomButtons"
 import { colors } from "@/theme/colors"
 import { mockContributors } from "../mockContributors"
-import Contributors from "../Contributors"
+import { Contributors } from "../Contributors"
 
 interface Contributor {
     image: string

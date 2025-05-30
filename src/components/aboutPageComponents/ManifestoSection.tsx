@@ -8,7 +8,7 @@ import StaticCard from "@/components/StaticCard"
 import Image from "next/image"
 import Grid from "@mui/material/Grid2"
 
-export default function ManifestoSection() {
+export const ManifestoSection = () => {
     return (
         <Box
             sx={{

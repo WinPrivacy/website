@@ -10,7 +10,7 @@ import { Contributors } from "../Contributors"
 import { mockContributors } from "../mockContributors"
 import Grid from "@mui/material/Grid2"
 
-export default function TeamContributorsSection() {
+export const TeamContributorsSection = () => {
     return (
         <Box
             sx={{
