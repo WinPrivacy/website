@@ -1,8 +1,8 @@
-export const mockContributors = [
+export const contributors = [
     {
-        image: "/coreContributors/yana.jpg",
-        name: "Alice Smith",
-        link: "https://twitter.com/alicesmith"
+        image: "/contributors/yana.jpg",
+        name: "Yana Matrosova",
+        link: "https://x.com/yana_tnfl"
     },
     {
         image: "https://randomuser.me/api/portraits/women/3.jpg",

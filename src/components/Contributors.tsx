@@ -2,6 +2,7 @@
 import React from "react"
 import { Box, Avatar, Tooltip } from "@mui/material"
 import { colors } from "@/theme/colors"
+import { contributors as allContributors } from "@/components/data/contributors"
 
 interface Contributor {
     image: string
@@ -10,10 +11,10 @@ interface Contributor {
 }
 
 interface ContributorsProps {
-    contributors: Contributor[]
+    contributors?: Contributor[]
 }
 
-export const Contributors: React.FC<ContributorsProps> = ({ contributors }) => (
+export const Contributors: React.FC<ContributorsProps> = ({ contributors = allContributors }) => (
     <Box
         sx={{
             display: "flex",
