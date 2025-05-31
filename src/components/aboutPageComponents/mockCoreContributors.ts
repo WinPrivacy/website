@@ -1,6 +1,6 @@
 export const mockCoreContributors = [
     {
-        image: "https://randomuser.me/api/portraits/women/11.jpg",
+        image: "/coreContributors/yana.jpg",
         name: "Jane Doe",
         link: "https://twitter.com/janedoe"
     },
