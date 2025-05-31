@@ -5,11 +5,6 @@ export const mockContributors = [
         link: "https://twitter.com/alicesmith"
     },
     {
-        image: "https://randomuser.me/api/portraits/men/2.jpg",
-        name: "Bob Johnson",
-        link: "https://twitter.com/bobjohnson"
-    },
-    {
         image: "https://randomuser.me/api/portraits/women/3.jpg",
         name: "Carol Lee",
         link: "https://twitter.com/carollee"
