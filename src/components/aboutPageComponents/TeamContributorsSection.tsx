@@ -7,7 +7,6 @@ import { SectionSubHeading } from "@/components/SectionSubHeading"
 import { CoreContributors } from "./CoreContributors"
 import { SecondaryButton } from "@/components/CustomButtons"
 import { Contributors } from "../Contributors"
-import { mockContributors } from "../mockContributors"
 import Grid from "@mui/material/Grid2"
 
 export const TeamContributorsSection = () => {
@@ -38,7 +37,7 @@ export const TeamContributorsSection = () => {
                     />
                 </Grid>
             </Grid>
-            <Contributors contributors={mockContributors} />
+            <Contributors />
 
             <Box mt={4}>
                 <SecondaryButton label="Become a contributor" />

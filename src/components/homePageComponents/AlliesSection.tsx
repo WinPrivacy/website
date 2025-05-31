@@ -4,8 +4,9 @@ import { Box } from "@mui/material"
 import { SectionHeading } from "@/components/SectionHeading"
 import { TertiaryButton } from "@/components/CustomButtons"
 import { colors } from "@/theme/colors"
-import { mockAllies } from "./mockAllies"
+import { allies as allAllies } from "@/components/data/allies"
 import Image from "next/image"
+import { Tooltip } from "@mui/material"
 
 interface Ally {
     logo: string
@@ -17,7 +18,7 @@ interface AlliesProps {
     allies?: Ally[]
 }
 
-export const AlliesSection: React.FC<AlliesProps> = ({ allies = mockAllies }) => (
+export const AlliesSection: React.FC<AlliesProps> = ({ allies = allAllies }) => (
     <Box
         sx={{
             border: `1px solid ${colors.accentOrange}`,
@@ -60,26 +61,28 @@ export const AlliesSection: React.FC<AlliesProps> = ({ allies = mockAllies }) =>
                         }
                     }}
                 >
-                    <a
-                        href={ally.link}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        style={{
-                            display: "flex",
-                            alignItems: "center",
-                            justifyContent: "center",
-                            height: "100%",
-                            width: "100%"
-                        }}
-                    >
-                        <Image
-                            src={ally.logo}
-                            alt={ally.name}
-                            width={160}
-                            height={60}
-                            style={{ objectFit: "contain", maxHeight: 60, maxWidth: 160 }}
-                        />
-                    </a>
+                    <Tooltip title={ally.name} arrow>
+                        <a
+                            href={ally.link}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            style={{
+                                display: "flex",
+                                alignItems: "center",
+                                justifyContent: "center",
+                                height: "100%",
+                                width: "100%"
+                            }}
+                        >
+                            <Image
+                                src={ally.logo}
+                                alt={ally.name}
+                                width={160}
+                                height={60}
+                                style={{ objectFit: "contain", maxHeight: 60, maxWidth: 160 }}
+                            />
+                        </a>
+                    </Tooltip>
                 </Box>
             ))}
         </Box>

@@ -4,20 +4,9 @@ import { Box } from "@mui/material"
 import { SectionHeading } from "@/components/SectionHeading"
 import { TertiaryButton } from "@/components/CustomButtons"
 import { colors } from "@/theme/colors"
-import { mockContributors } from "../mockContributors"
 import { Contributors } from "../Contributors"
 
-interface Contributor {
-    image: string
-    name: string
-    link: string
-}
-
-interface ContributorsProps {
-    contributors?: Contributor[]
-}
-
-export const ContributorsSection: React.FC<ContributorsProps> = ({ contributors = mockContributors }) => (
+export const ContributorsSection: React.FC = () => (
     <Box
         sx={{
             border: `1px solid ${colors.accentOrange}`,
@@ -35,7 +24,7 @@ export const ContributorsSection: React.FC<ContributorsProps> = ({ contributors 
                 mb: 4
             }}
         >
-            <Contributors contributors={contributors} />
+            <Contributors />
         </Box>
         <Box sx={{ textAlign: "left", mt: 2 }}>
             <TertiaryButton label="Become One" />
