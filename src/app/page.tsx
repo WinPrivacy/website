@@ -9,7 +9,7 @@ import AlliesSection from "@/components/homePageComponents/AlliesSection"
 import GetInTouchSection from "@/components/homePageComponents/GetInTouchSection"
 export default function Home() {
     return (
-        <Stack spacing={4} px={{ xs: 2 }}>
+        <Stack spacing={4}>
             <HomePageHeader />
             <Hashtags />
             <Box sx={{ border: `1px solid ${colors.accentOrange}`, borderRadius: 1 }}>

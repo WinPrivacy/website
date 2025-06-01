@@ -4,7 +4,7 @@ import Image from "next/image"
 export default function Footer() {
     return (
         <footer className="mt-20 mb-8 items-center justify-center space-x-5 text-[#B5B5B5] px-5">
-            <div className="flex justify-between mb-16">
+            <div className="flex flex-wrap space-x-10 space-y-10 justify-between mb-16">
                 <div className="flex items-start">
                     <Image src="/icon.svg" alt="icon" width={71} height={38} />
                 </div>
@@ -98,7 +98,7 @@ export default function Footer() {
                 </div>
             </div>
             <div className="border-t border-[#3D3D3D] my-4" />
-            <div className="flex space-x-2 items-center mt-6">
+            <div className="flex flex-wrap space-x-2 items-center mt-6">
                 <a className="font-medium text-[#B5B5B5]">Privacy Policy</a>
                 <div className="h-5 border-l border-[#B5B5B5]" />
                 <div className="font-medium text-[#B5B5B5]">
