@@ -11,7 +11,8 @@ export const ContributorsSection: React.FC = () => (
         sx={{
             border: `1px solid ${colors.accentOrange}`,
             borderRadius: 1,
-            p: { xs: 2 }
+            px: { xs: 2 },
+            py: { xs: 4 }
         }}
     >
         <SectionHeading title="Contributors" text="Contributors make up our community, join us today!" />

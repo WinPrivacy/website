@@ -39,15 +39,16 @@ export const UpcomingEventsSection: React.FC<UpcomingEventsSectionProps> = ({ ev
         sx={{
             border: `1px solid ${colors.accentOrange}`,
             borderRadius: 1,
-            p: { xs: 2 }
+            px: { xs: 2 },
+            py: { xs: 4 }
         }}
     >
         <SectionHeading title="Upcoming" text="" />
         <Box mt={4}>
             {events.map((event, idx) => (
-                <Box key={idx} mb={idx < events.length - 1 ? 6 : 0}>
+                <Box key={idx}>
                     <UpcomingEvent {...event} />
-                    {idx < events.length - 1 && <Divider sx={{ borderColor: colors.mediumGray, my: 4 }} />}
+                    {idx < events.length - 1 && <Divider sx={{ borderColor: colors.mediumGray, my: 3 }} />}
                 </Box>
             ))}
         </Box>
