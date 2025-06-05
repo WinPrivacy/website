@@ -12,11 +12,25 @@ export default function HomePageHeader() {
             alignItems="center"
             justifyContent="center"
             gap={4}
-            height={{ xs: "300px", md: "570px" }}
+            height={{ xs: "auto", md: "570px" }}
             px={{ xs: 2 }}
+            padding={{ xs: 4, sm: 6, md: 8 }}
             sx={{ border: `1px solid ${colors.accentOrange}`, borderRadius: 1 }}
         >
-            <Typography variant="h3" align="center" gutterBottom>
+            <Typography
+                sx={{
+                    fontSize: {
+                        xs: "1.5rem",
+                        sm: "2rem",
+                        md: "2.5rem",
+                        lg: "3rem"
+                    },
+                    fontWeight: "bold"
+                }}
+                variant="h3"
+                align="center"
+                gutterBottom
+            >
                 Privacy wasn't built with us in mind.
                 <br />
                 So we're building it ourselves.

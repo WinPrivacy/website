@@ -7,7 +7,7 @@ import { Box } from "@mui/material"
 
 export default function Events() {
     return (
-        <Stack px={{ xs: 2 }} spacing={4}>
+        <Stack spacing={4}>
             <EventsPageHeader />
             <Grid container spacing={{ xs: 2 }} alignItems="stretch">
                 <Grid size={{ xs: 12, md: 4 }}></Grid>
