@@ -12,7 +12,8 @@ export const OurHistorySection = () => {
             sx={{
                 border: `1px solid ${colors.accentOrange}`,
                 borderRadius: 1,
-                p: { xs: 2, md: 4 },
+                px: { xs: 2 },
+                py: { xs: 4 },
                 overflow: "hidden"
             }}
         >
