@@ -7,7 +7,7 @@ import { ContactsGrassrootsSection } from "@/components/aboutPageComponents/Cont
 
 export default function About() {
     return (
-        <Stack spacing={4} px={{ xs: 2 }}>
+        <Stack spacing={4}>
             <AboutPageHeader />
             <OurHistorySection />
             <ManifestoSection />
