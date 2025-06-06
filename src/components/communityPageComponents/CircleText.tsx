@@ -1,6 +1,5 @@
 import React from "react"
 import Box from "@mui/material/Box"
-import { colors } from "@/theme/colors"
 import ReactMarkdown from "react-markdown"
 import Typography from "@mui/material/Typography"
 
