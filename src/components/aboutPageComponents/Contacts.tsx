@@ -15,7 +15,7 @@ export const Contacts = () => (
             display: "flex",
             flexDirection: "column",
             alignItems: "flex-start",
-            minHeight: 340
+            minHeight: 180
         }}
     >
         <SectionHeading title="Contact" text="" />
