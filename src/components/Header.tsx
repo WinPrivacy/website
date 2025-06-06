@@ -57,7 +57,7 @@ export default function Header() {
                         </li>
                         <li>
                             <Link
-                                href="/"
+                                href="/community"
                                 className={`${pathname === "/community" ? "text-[#EA5600]" : "text-white"} hover:text-[#EA5600] font-bold`}
                             >
                                 Community
@@ -65,7 +65,7 @@ export default function Header() {
                         </li>
                         <li>
                             <Link
-                                href="/"
+                                href="/resources"
                                 className={`${pathname === "/resources" ? "text-[#EA5600]" : "text-white"} hover:text-[#EA5600] font-bold`}
                             >
                                 Resources
@@ -73,8 +73,8 @@ export default function Header() {
                         </li>
                         <li>
                             <Link
-                                href="/"
-                                className={`${pathname === "/getinvolved" ? "text-[#EA5600]" : "text-white"} hover:text-[#EA5600] font-bold`}
+                                href="/getInvolved"
+                                className={`${pathname === "/getInvolved" ? "text-[#EA5600]" : "text-white"} hover:text-[#EA5600] font-bold`}
                             >
                                 Get involved
                             </Link>

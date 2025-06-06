@@ -35,7 +35,7 @@ export const DataBaseSection: React.FC = () => (
                     text="Need help or want to offer it? Our 'Looking for Help' and 'I Can Help With' tags match community members for mutual support—technical, strategic, or emotional. It's all built on reciprocity, not extraction."
                 />
             </Grid>
-            <Grid size={{ xs: 12, md: 3 }}>
+            <Grid size={{ xs: 12, md: 3 }} marginTop={4}>
                 <SecondaryButton label="Join now" fullWidth />
             </Grid>
         </Grid>

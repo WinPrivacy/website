@@ -9,7 +9,7 @@ import { GlobalMeetFundSection } from "@/components/communityPageComponents/Glob
 import { HelpLineSection } from "@/components/communityPageComponents/HelpLineSection"
 export default function Community() {
     return (
-        <Stack px={{ xs: 2 }} spacing={4}>
+        <Stack spacing={4}>
             <CommunityPageHeader />
             <Box width="100%">
                 <Grid container alignItems="stretch" columnSpacing={4}>
