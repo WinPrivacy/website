@@ -12,7 +12,7 @@ export default function Header() {
     return (
         <header className="border-1 rounded border-[#EA5600] mb-5 mt-3">
             <div className="flex flex-wrap items-center justify-between mx-auto">
-                <div className="flex space-x-2 items-center px-2 py-6 xl:py-0 ml-2">
+                <div className="flex space-x-2 items-center py-6 xl:py-0 ml-2">
                     <Link href="/">
                         <Image className="w-auto" src="/logo.svg" alt="logo" width={250} height={48} priority />
                     </Link>
