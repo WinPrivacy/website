@@ -16,11 +16,17 @@ const JoinCommunitySection: React.FC = () => (
             width: "100%"
         }}
     >
-        <Grid container columns={12} spacing={4}>
-            <Grid size={4}>
+        <Grid container columns={12} spacing={4} direction={{ xs: "column", md: "row" }}>
+            <Grid size={{ xs: 12, md: 4 }}>
                 <SectionSubHeading title="Join Our Community" text="" />
             </Grid>
-            <Grid size={8} display="flex" flexDirection="column" alignItems="flex-end" justifyContent="center">
+            <Grid
+                size={{ xs: 12, md: 8 }}
+                display="flex"
+                flexDirection="column"
+                alignItems="flex-end"
+                justifyContent="center"
+            >
                 <Paragraf
                     title=""
                     text={
