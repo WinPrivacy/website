@@ -88,36 +88,43 @@ export const ManifestoSection = () => {
                         </Typography>
                     </Grid>
                 </Grid>
-                <Grid container spacing={2} alignItems="stretch">
-                    <Grid size={{ xs: 12, md: 2.4 }}>
+                <Grid
+                    container
+                    spacing={2}
+                    columns={12}
+                    alignContent="center"
+                    justifyContent="space-around"
+                    direction={{ xs: "column", md: "row" }}
+                >
+                    <Grid>
                         <StaticCard
                             icon="/icons/rectangle.svg"
                             title="Action over tokenism"
                             text="We're done with being the 'diversity panel' at conferences. We build, research, code, design, and lead."
                         />
                     </Grid>
-                    <Grid size={{ xs: 12, md: 2.4 }}>
+                    <Grid>
                         <StaticCard
                             icon="/icons/slash.svg"
                             title="Community over competition"
                             text="In a field where we're often made to feel like we're competing for limited seats, we reject scarcity and create abundance."
                         />
                     </Grid>
-                    <Grid size={{ xs: 12, md: 2.4 }}>
+                    <Grid>
                         <StaticCard
                             icon="/icons/circle.svg"
                             title="Security in solidarity"
                             text="Privacy vulnerabilities affect different communities in different ways. We stand with everyone fighting for their digital rights."
                         />
                     </Grid>
-                    <Grid size={{ xs: 12, md: 2.4 }}>
+                    <Grid>
                         <StaticCard
                             icon="/icons/rectangle.svg"
                             title="Principled progress"
                             text="Not all innovation moves us forward. We evaluate new technologies by asking: who benefits, who is harmed, and who decides?"
                         />
                     </Grid>
-                    <Grid size={{ xs: 12, md: 2.4 }}>
+                    <Grid>
                         <StaticCard
                             icon="/icons/slash.svg"
                             title="Knowledge as liberation"

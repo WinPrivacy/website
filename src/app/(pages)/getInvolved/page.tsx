@@ -7,7 +7,7 @@ import { RequestTrainingSection } from "@/components/getInvolvedPageComponents/R
 
 export default function GetInvolved() {
     return (
-        <Stack px={{ xs: 2 }} spacing={4}>
+        <Stack spacing={4}>
             <GetInvolvedPageHeader />
             <DataBaseSection />
             <Grid container alignItems="stretch" columnSpacing={4}>

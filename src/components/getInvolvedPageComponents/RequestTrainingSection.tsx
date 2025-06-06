@@ -42,7 +42,7 @@ export const RequestTrainingSection: React.FC = () => (
                 />
             </Grid>
         </Grid>
-        <Grid container direction={{ xs: "column", md: "row" }}>
+        <Grid container direction={{ xs: "column", md: "row" }} mt={4}>
             <Grid size={{ xs: 12, md: 4 }}>
                 <SectionSubHeading
                     title="What We Offer"
@@ -52,36 +52,43 @@ export const RequestTrainingSection: React.FC = () => (
                 />
             </Grid>
         </Grid>
-        <Grid container spacing={2} columns={12} direction={{ xs: "column", md: "row" }}>
-            <Grid size={{ xs: 12, md: 2.4 }}>
+        <Grid
+            container
+            spacing={2}
+            columns={12}
+            alignContent="center"
+            justifyContent="space-around"
+            direction={{ xs: "column", md: "row" }}
+        >
+            <Grid>
                 <StaticCard
                     icon="/icons/rectangle.svg"
                     title="Organizational Assessments"
                     text="We commission womxn-led research at the intersection of gender, cryptography, and privacy to ask the questions no one else is asking."
                 />
             </Grid>
-            <Grid size={{ xs: 12, md: 2.4 }}>
+            <Grid>
                 <StaticCard
                     icon="/icons/slash.svg"
                     title="Customized Workshops"
                     text="A peer-matching initiative that connects newcomers with experienced guides to navigate events, hackathons, and the Web3 world together."
                 />
             </Grid>
-            <Grid size={{ xs: 12, md: 2.4 }}>
+            <Grid>
                 <StaticCard
                     icon="/icons/circle.svg"
                     title="Policy Development"
                     text="We fund womxn to travel, learn, speak, and build in privacy-focused spaces—removing financial barriers to participation."
                 />
             </Grid>
-            <Grid size={{ xs: 12, md: 2.4 }}>
+            <Grid>
                 <StaticCard
                     icon="/icons/rectangle.svg"
                     title="Incident Response Training"
                     text="Our community database helps surface and support underrepresented talent in privacy by making contributors visible, connected, and ready to be found."
                 />
             </Grid>
-            <Grid size={{ xs: 12, md: 2.4 }}>
+            <Grid>
                 <StaticCard
                     icon="/icons/slash.svg"
                     title="Accessibility Audits"
