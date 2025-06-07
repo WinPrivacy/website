@@ -5,43 +5,53 @@ export const contributors = [
         link: "https://x.com/yana_tnfl"
     },
     {
-        image: "https://randomuser.me/api/portraits/women/3.jpg",
-        name: "Carol Lee",
-        link: "https://twitter.com/carollee"
+        image: "ais.png",
+        name: "Ais",
+        link: "https://x.com/aisconnolly"
     },
     {
-        image: "https://randomuser.me/api/portraits/men/4.jpg",
-        name: "David Kim",
-        link: "https://twitter.com/davidkim"
+        image: "anaphant.png",
+        name: "Anaphant",
+        link: "https://x.com/anaphant0024"
     },
     {
-        image: "https://randomuser.me/api/portraits/women/5.jpg",
-        name: "Eva Brown",
-        link: "https://twitter.com/evabrown"
+        image: "eve.png",
+        name: "Evi",
+        link: "https://github.com/Tranquil-Flow"
     },
     {
-        image: "https://randomuser.me/api/portraits/men/6.jpg",
-        name: "Frank Green",
-        link: "https://twitter.com/frankgreen"
+        image: "evin.png",
+        name: "Evin McMullen",
+        link: "https://x.com/provenauthority"
     },
     {
-        image: "https://randomuser.me/api/portraits/women/7.jpg",
-        name: "Grace Miller",
-        link: "https://twitter.com/gracemiller"
+        image: "karli.png",
+        name: "Derya Karli",
+        link: "https://x.com/DeryaKarl"
     },
     {
-        image: "https://randomuser.me/api/portraits/men/8.jpg",
-        name: "Henry Wilson",
-        link: "https://twitter.com/henrywilson"
+        image: "kirsten.png",
+        name: "Kirsten Pomales",
+        link: "https://www.kirstenpomales.com/"
     },
     {
-        image: "https://randomuser.me/api/portraits/women/9.jpg",
-        name: "Ivy Martinez",
-        link: "https://twitter.com/ivymartinez"
+        image: "leah.png",
+        name: "Leah",
+        link: "https://x.com/binpige0n"
     },
     {
-        image: "https://randomuser.me/api/portraits/men/10.jpg",
-        name: "Jack Lee",
-        link: "https://twitter.com/jacklee"
+        image: "liz.png",
+        name: "Liz",
+        link: "https://x.com/liz315"
+    },
+      {
+        image: "roberta.png",
+        name: "Roberta",
+        link: "https://www.linkedin.com/in/roberta-d-agostino"
+    },
+      {
+        image: "sterling.png",
+        name: "Sterling",
+        link: "https://www.sterlingschuyler.com/"
     }
 ]
