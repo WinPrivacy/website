@@ -48,5 +48,10 @@ export const coreContributors = [
         image: "https://randomuser.me/api/portraits/men/10.jpg",
         name: "Jack Lee",
         link: "https://twitter.com/jacklee"
+    },
+    {
+        image: "/contributors/yana.jpg",
+        name: "Yana Matrosova",
+        link: "https://x.com/yana_tnfl"
     }
 ]
