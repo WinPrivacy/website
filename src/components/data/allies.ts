@@ -1,11 +1,11 @@
 export const allies = [
     {
-        logo: "/allies/react-icon.svg",
-        name: "ReactJS",
-        link: "https://reactjs.org/"
+        logo: "/allies/railgun.svg",
+        name: "RAILGUN",
+        link: "https://www.railgun.org/"
     },
     {
-        logo: "/allies/react-icon.svg",
+        logo: "/allies/logos.svg",
         name: "ReactJS",
         link: "https://reactjs.org/"
     },
