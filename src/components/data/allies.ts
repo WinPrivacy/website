@@ -6,27 +6,48 @@ export const allies = [
     },
     {
         logo: "/allies/logos.svg",
-        name: "ReactJS",
-        link: "https://reactjs.org/"
+        name: "Logos",
+        link: "https://x.com/Logos_Network"
     },
     {
-        logo: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg",
-        name: "Tailwind CSS",
-        link: "https://tailwindcss.com/"
+        logo: "BlockLeaders.svg",
+        name: "BlockLeaders",
+        link: "https://www.blockleaders.io/"
     },
     {
-        logo: "https://upload.wikimedia.org/wikipedia/commons/6/64/Expressjs.png",
-        name: "ExpressJS",
-        link: "https://expressjs.com/"
+        logo: "EUCI.svg",
+        name: "EUCI",
+        link: "https://eu.ci/"
     },
     {
-        logo: "https://upload.wikimedia.org/wikipedia/commons/9/96/Sass_Logo_Color.svg",
-        name: "Sass",
-        link: "https://sass-lang.com/"
+        logo: "dyne.svg",
+        name: "Dyne",
+        link: "https://dyne.org/"
     },
     {
-        logo: "https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg",
-        name: "Figma",
-        link: "https://figma.com/"
-    }
+        logo: "ethrome.svg",
+        name: "ETHRome",
+        link: "https://www.ethrome.org/"
+    },
+       {
+        logo: "hopr.svg",
+        name: "HOPR",
+        link: "https://hoprnet.org/"
+    },
+   {
+        logo: "urbeeth.svg",
+        name: "Urbe.eth",
+        link: "https://x.com/urbeEth"
+    },
+   {
+        logo: "ethrome.svg",
+        name: "ETHRome",
+        link: "https://www.ethrome.org/"
+    },
+     {
+        logo: "w3pnlogo.svg",
+        name: "Web3Privacy Now",
+        link: "https://web3privacy.info/"
+    },
+
 ]
