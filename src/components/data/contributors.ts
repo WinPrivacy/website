@@ -44,12 +44,12 @@ export const contributors = [
         name: "Liz",
         link: "https://x.com/liz315"
     },
-      {
+    {
         image: "roberta.png",
         name: "Roberta",
         link: "https://www.linkedin.com/in/roberta-d-agostino"
     },
-      {
+    {
         image: "sterling.png",
         name: "Sterling",
         link: "https://www.sterlingschuyler.com/"

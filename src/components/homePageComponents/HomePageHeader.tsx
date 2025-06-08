@@ -31,9 +31,9 @@ export default function HomePageHeader() {
                 align="center"
                 gutterBottom
             >
-                Privacy wasn't built with us in mind.
+                Privacy wasn&apos;t built with us in mind.
                 <br />
-                So we're building it ourselves.
+                So we&apos;re building it ourselves.
             </Typography>
             <Typography variant="body1" align="center" gutterBottom>
                 Womxn in Web3 Privacy is a grassroots collective reclaiming

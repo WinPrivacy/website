@@ -3,7 +3,6 @@ import { EventsPageHeader } from "@/components/eventsPageComponents/EventsPageHe
 import { UpcomingEventsSection } from "@/components/eventsPageComponents/UpcomingEventsSection"
 import { PastEventsSection } from "@/components/eventsPageComponents/PastEventsSection"
 import Grid from "@mui/material/Grid2"
-import { Box } from "@mui/material"
 
 export default function Events() {
     return (

@@ -30,7 +30,7 @@ export default function GetInTouchSection() {
         >
             <SectionHeading title="Get In Touch" text="Contributors makes up our community, join us today!" />
             <Stack direction="row" spacing={0} mt={6} justifyContent="flex-start">
-                {contacts.map((contact, idx) => (
+                {contacts.map((contact) => (
                     <Box
                         key={contact.label}
                         component="a"

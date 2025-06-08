@@ -53,7 +53,7 @@ export const EducationalMaterialsSection: React.FC = () => {
                             onClick={() => setCurrentUrl(videos[1].url)}
                         >
                             <Image
-                                src={videos[1].image}
+                                src={videos[1].image!}
                                 alt="Video placeholder"
                                 width={640}
                                 height={360}
@@ -74,7 +74,7 @@ export const EducationalMaterialsSection: React.FC = () => {
                             onClick={() => setCurrentUrl(videos[2].url)}
                         >
                             <Image
-                                src={videos[2].image}
+                                src={videos[2].image!}
                                 alt="Video placeholder"
                                 width={640}
                                 height={360}
@@ -96,7 +96,7 @@ export const EducationalMaterialsSection: React.FC = () => {
                         onClick={() => setCurrentUrl(videos[3].url)}
                     >
                         <Image
-                            src={videos[3].image}
+                            src={videos[3].image!}
                             alt="Video placeholder"
                             width={640}
                             height={360}
@@ -117,7 +117,7 @@ export const EducationalMaterialsSection: React.FC = () => {
                         onClick={() => setCurrentUrl(videos[4].url)}
                     >
                         <Image
-                            src={videos[4].image}
+                            src={videos[4].image!}
                             alt="Video placeholder"
                             width={640}
                             height={360}
@@ -138,7 +138,7 @@ export const EducationalMaterialsSection: React.FC = () => {
                         onClick={() => setCurrentUrl(videos[5]?.url)}
                     >
                         <Image
-                            src={videos[5]?.image}
+                            src={videos[5].image!}
                             alt="Video placeholder"
                             width={640}
                             height={360}

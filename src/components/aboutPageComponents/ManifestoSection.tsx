@@ -100,8 +100,8 @@ export const ManifestoSection = () => {
                             Our Commitment
                         </Typography>
                         <Typography variant="body1" sx={{ color: colors.lightGray, mb: 4 }}>
-                            We don't seek to be included in spaces that weren't built for us—we're creating spaces where
-                            everyone's expertise is recognized, valued, and amplified.
+                            We don&apos;t seek to be included in spaces that weren&apos;t built for us—we&apos;re
+                            creating spaces where everyone&apos;s expertise is recognized, valued, and amplified.
                         </Typography>
                         <Typography variant="body1" sx={{ color: colors.lightGray, mb: 4 }}>
                             We believe in:

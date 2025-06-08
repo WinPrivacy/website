@@ -29,25 +29,24 @@ export const allies = [
         name: "ETHRome",
         link: "https://www.ethrome.org/"
     },
-       {
+    {
         logo: "hopr.svg",
         name: "HOPR",
         link: "https://hoprnet.org/"
     },
-   {
+    {
         logo: "urbeeth.svg",
         name: "Urbe.eth",
         link: "https://x.com/urbeEth"
     },
-   {
+    {
         logo: "ethrome.svg",
         name: "ETHRome",
         link: "https://www.ethrome.org/"
     },
-     {
+    {
         logo: "w3pnlogo.svg",
         name: "Web3Privacy Now",
         link: "https://web3privacy.info/"
-    },
-
+    }
 ]
