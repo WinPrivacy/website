@@ -25,12 +25,16 @@ export const CircleText: React.FC<CircleTextProps> = ({ text }) => (
         <Box sx={{ px: 3, width: "100%" }}>
             <ReactMarkdown
                 components={{
-                    strong: ({ node, ...props }) => (
+                    strong: ({ ...props }) => (
                         <Typography variant="body1" fontWeight={700}>
                             {props.children}
                         </Typography>
                     ),
-                    p: ({ node, ...props }) => <Typography variant="body1">{props.children}</Typography>
+                    p: ({ ...props }) => (
+                        <Typography variant="body1" component="span">
+                            {props.children}
+                        </Typography>
+                    )
                 }}
             >
                 {text}

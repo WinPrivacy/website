@@ -21,7 +21,7 @@ export const PrivacyToolsSection: React.FC = () => (
         <Grid container spacing={2}>
             <Grid size={{ xs: 12, md: 9 }}>
                 <SectionHeading title="Privacy Tools" text="" />
-                <Typography variant="body1" sx={{ mt: 2 }}>
+                <Typography variant="body1" sx={{ mt: 2 }} component="span">
                     <ReactMarkdown
                         components={{
                             a: (props) => (

@@ -67,7 +67,7 @@ export const WhatWeOffer: React.FC = () => (
                         Apply for Support
                     </Typography>
                     <Typography variant="body1" sx={{ color: colors.lightGray }}>
-                        We'd love to hear your idea.
+                        We&apos;d love to hear your idea.
                     </Typography>
                 </Box>
                 <Box minWidth={180}>
