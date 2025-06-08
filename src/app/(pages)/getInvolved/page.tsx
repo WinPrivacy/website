@@ -10,7 +10,7 @@ export default function GetInvolved() {
         <Stack spacing={4}>
             <GetInvolvedPageHeader />
             <DataBaseSection />
-            <Grid container alignItems="stretch" columnSpacing={4}>
+            <Grid container alignItems="stretch" spacing={4}>
                 <Grid size={{ xs: 12, md: 6 }}>
                     <Bounties />
                 </Grid>
