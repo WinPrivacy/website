@@ -25,7 +25,7 @@ export const ManifestoSection = () => {
                     <SectionSubHeading
                         title="Reclaiming Our Space in Privacy's Narrative"
                         text={
-                            "In a digital landscape where surveillance is the default and exploitation is built into systems, privacy isn't just technical—it's political. And its politics have always been gendered.\n\nFrom Ada Lovelace's foundational work in computing to the women of Bletchley Park who broke impossible codes, women have been architects of privacy and security from the beginning. Yet our voices, perspectives, and experiences have been systematically undervalued, unacknowledged, and often deliberately erased.\n\nThis erasure doesn't just harm us—it harms privacy itself."
+                            "In a digital landscape where surveillance is the default and exploitation is built into systems, privacy isn't just technical-it's political. And its politics have always been gendered.\n\nFrom Ada Lovelace's foundational work in computing to the women of Bletchley Park who broke impossible codes, women have been architects of privacy and security from the beginning. Yet our voices, perspectives, and experiences have been systematically undervalued, unacknowledged, and often deliberately erased.\n\nThis erasure doesn't just harm us-it harms privacy itself."
                         }
                     />
                     <Divider sx={{ borderColor: colors.mediumGray, my: 3 }} />
@@ -100,7 +100,7 @@ export const ManifestoSection = () => {
                             Our Commitment
                         </Typography>
                         <Typography variant="body1" sx={{ color: colors.lightGray, mb: 4 }}>
-                            We don&apos;t seek to be included in spaces that weren&apos;t built for us—we&apos;re
+                            We don&apos;t seek to be included in spaces that weren&apos;t built for us-we&apos;re
                             creating spaces where everyone&apos;s expertise is recognized, valued, and amplified.
                         </Typography>
                         <Typography variant="body1" sx={{ color: colors.lightGray, mb: 4 }}>

@@ -20,7 +20,7 @@ export const HelpLineSection: React.FC = () => (
         <SectionSubHeading
             title="Beta, but here for you"
             text={
-                "Sometimes you just need help—no introductions, no spotlight, just someone who gets it. Helpline is an anonymous form where you can reach out if you're facing a challenge, stuck on a tech issue, or simply need support navigating the Web3 space. It's not for financial aid (yet), but it is for the moments when Googling won't cut it and you need a human (or several) to have your back. We're still shaping how this initiative will work—how we respond, organize, and offer care—but the door is open. And we're listening."
+                "Sometimes you just need help-no introductions, no spotlight, just someone who gets it. Helpline is an anonymous form where you can reach out if you're facing a challenge, stuck on a tech issue, or simply need support navigating the Web3 space. It's not for financial aid (yet), but it is for the moments when Googling won't cut it and you need a human (or several) to have your back. We're still shaping how this initiative will work-how we respond, organize, and offer care-but the door is open. And we're listening."
             }
         />
         <Box mt={3}>

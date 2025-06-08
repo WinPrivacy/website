@@ -30,7 +30,7 @@ const JoinCommunitySection: React.FC = () => (
                 <Paragraf
                     title=""
                     text={
-                        "We host monthly onboarding calls. This call is your invitation into the fold. Whether you're here to contribute, collaborate, or just vibe-check what we're about, our onboarding session walks you through what we do, how we work, and where you might fit in. No prerequisites, no gatekeeping - just an open call to meet the team, explore upcoming projects, and find your place in the collective. Bring your questions, your curiosity, and your camera (or not). We're building something messy, intentional, and radically supportive—and you're invited."
+                        "We host monthly onboarding calls. This call is your invitation into the fold. Whether you're here to contribute, collaborate, or just vibe-check what we're about, our onboarding session walks you through what we do, how we work, and where you might fit in. No prerequisites, no gatekeeping - just an open call to meet the team, explore upcoming projects, and find your place in the collective. Bring your questions, your curiosity, and your camera (or not). We're building something messy, intentional, and radically supportive-and you're invited."
                     }
                 />
                 <Box mt={4} width="100%" display="flex" justifyContent="flex-start">

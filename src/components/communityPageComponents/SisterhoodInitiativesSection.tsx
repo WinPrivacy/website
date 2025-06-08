@@ -24,7 +24,7 @@ export const SisterhoodInitiativesSection: React.FC = () => (
                 <Paragraf
                     title=""
                     text={
-                        "No one should enter Web3 feeling lost or alone. The Sisterhood pairs newcomers with experienced guides for conferences, hackathons, and beyond—offering support, orientation, and real connection without awkwardness or ego. Whether you're brand new or deep in the space, it's about being seen, matched with care, and reminded that in Web3, sisterhood is infrastructure.\n\nReady to be matched - or down to be the sister who shows the ropes?"
+                        "No one should enter Web3 feeling lost or alone. The Sisterhood pairs newcomers with experienced guides for conferences, hackathons, and beyond-offering support, orientation, and real connection without awkwardness or ego. Whether you're brand new or deep in the space, it's about being seen, matched with care, and reminded that in Web3, sisterhood is infrastructure.\n\nReady to be matched - or down to be the sister who shows the ropes?"
                     }
                 />
                 <Box mt={3}>

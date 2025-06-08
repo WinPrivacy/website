@@ -40,7 +40,7 @@ export const MonthlyCallsSection: React.FC = () => (
                     <SectionSubHeading
                         title="Our Philosophy"
                         text={
-                            "We've chosen intentionality over scale. Instead of growing fast, we grow deep—building a space where vulnerability is welcomed, disagreement is generative, and privacy is practiced as a collective right."
+                            "We've chosen intentionality over scale. Instead of growing fast, we grow deep-building a space where vulnerability is welcomed, disagreement is generative, and privacy is practiced as a collective right."
                         }
                     />
                 </Grid>

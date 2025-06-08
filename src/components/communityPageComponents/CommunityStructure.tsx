@@ -37,7 +37,7 @@ export const CommunityStructure: React.FC = () => (
         <Box sx={{ position: "relative", zIndex: 1, maxWidth: 1600, mx: "auto" }}>
             <SectionSubHeading
                 title="Our Community Structure"
-                text={"We value all forms of engagement—each one crucial to our collective:"}
+                text={"We value all forms of engagement-each one crucial to our collective:"}
             />
             <Grid
                 container

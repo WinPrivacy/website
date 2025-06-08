@@ -12,7 +12,7 @@ export const InitiativesSection = () => {
                 <Grid size={{ xs: 12, lg: 4 }}>
                     <SectionSubHeading
                         title="Our initiatives"
-                        text="We're building the infrastructure for a more inclusive privacy movement—through research, mentorship, funding, visibility, and training led by and for womxn."
+                        text="We're building the infrastructure for a more inclusive privacy movement-through research, mentorship, funding, visibility, and training led by and for womxn."
                         link={{ href: "#", label: "Learn more link" }}
                     />
                 </Grid>
@@ -27,7 +27,7 @@ export const InitiativesSection = () => {
                     <InitiativesCard
                         icon={"/icons/scholarships.svg"}
                         title="Scholarships"
-                        text="We fund womxn to travel, learn, speak, and build in privacy-focused spaces—removing financial barriers to participation."
+                        text="We fund womxn to travel, learn, speak, and build in privacy-focused spaces-removing financial barriers to participation."
                     />
                 </Grid>
                 {/* Second row: Research, Database, Inclusivity Training */}

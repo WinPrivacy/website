@@ -12,7 +12,7 @@ const paragraphs = [
         text: "Our blog is a space for in-depth reflections, technical breakdowns, policy critiques, and personal stories about privacy. We publish work from across our community and support contributors with editing and amplification."
     },
     {
-        text: "Want to write with us? Send a pitch or draft that aligns with our values here—we'll work with you to publish it (with your name or pseudonym) and share it widely. Your voice belongs in the privacy conversation."
+        text: "Want to write with us? Send a pitch or draft that aligns with our values here-we'll work with you to publish it (with your name or pseudonym) and share it widely. Your voice belongs in the privacy conversation."
     }
 ]
 
