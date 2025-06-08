@@ -27,8 +27,8 @@ const navButtonStyles = (active: boolean, disabled: boolean) => ({
 
 export const BlogSlider: React.FC = () => {
     const scrollRef = useRef<HTMLDivElement>(null)
-    const [canScrollLeft, setCanScrollLeft] = useState(false)
-    const [canScrollRight, setCanScrollRight] = useState(false)
+    const [canScrollLeft, setCanScrollLeft] = useState(true)
+    const [canScrollRight, setCanScrollRight] = useState(true)
 
     // Check scroll position to enable/disable buttons
     const checkScroll = () => {

@@ -6,7 +6,14 @@ import { colors } from "@/theme/colors"
 export const ResourcesPageHeader = () => {
     return (
         <Box px={{ xs: 2 }} py={{ xs: 3 }} sx={{ border: `1px solid ${colors.accentOrange}`, borderRadius: 1 }}>
-            <Image src="/headers/resources.svg" alt="About Page Header" width={378} height={86} />
+            <Image
+                src="/headers/resources.svg"
+                alt="Resources Page Header"
+                width={378}
+                height={86}
+                style={{ width: "100%", maxWidth: 378, height: "auto", maxHeight: 86 }}
+                sizes="(max-width: 600px) 200px, 378px"
+            />
         </Box>
     )
 }

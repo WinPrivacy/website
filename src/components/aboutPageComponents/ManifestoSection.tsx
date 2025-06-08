@@ -37,38 +37,58 @@ export const ManifestoSection = () => {
                     />
                 </Grid>
                 <Grid size={{ xs: 12, md: 6 }}>
-                    <Box sx={{ position: "relative", width: "100%", minHeight: 420 }}>
-                        <Image
-                            src="/images/manifesto-1.png"
-                            alt="Ada Lovelace"
-                            width={560}
-                            height={560}
-                            style={{
-                                width: "560px",
-                                height: "560px",
-                                borderRadius: 4,
-                                position: "relative",
-                                zIndex: 1
-                            }}
-                        />
-                        <Box
-                            sx={{
-                                position: "absolute",
-                                left: 40,
-                                bottom: -180,
-                                zIndex: 2,
-                                width: "100%",
-                                display: "flex",
-                                justifyContent: "flex-start"
-                            }}
-                        >
+                    <Box sx={{ position: { xs: "static", md: "relative" }, width: "100%", minHeight: 420 }}>
+                        <Box sx={{ display: { xs: "block", md: "none" } }}>
+                            <Image
+                                src="/images/manifesto-1.png"
+                                alt="Ada Lovelace"
+                                width={280}
+                                height={280}
+                                style={{ width: "100%", height: "auto", borderRadius: 4, marginBottom: 16 }}
+                            />
                             <Image
                                 src="/images/manifesto-2.png"
                                 alt="Women at computers"
-                                width={580}
-                                height={320}
-                                style={{ width: "580px", height: "320px", borderRadius: 4 }}
+                                width={290}
+                                height={160}
+                                style={{ width: "100%", height: "auto", borderRadius: 4 }}
                             />
+                        </Box>
+                        <Box sx={{ display: { xs: "none", md: "block" } }}>
+                            <Image
+                                src="/images/manifesto-1.png"
+                                alt="Ada Lovelace"
+                                width={560}
+                                height={560}
+                                style={{
+                                    width: "100%",
+                                    maxWidth: 560,
+                                    height: "auto",
+                                    maxHeight: 560,
+                                    borderRadius: 4,
+                                    position: "relative",
+                                    zIndex: 1
+                                }}
+                            />
+                            <Box
+                                sx={{
+                                    position: "absolute",
+                                    left: 40,
+                                    bottom: -180,
+                                    zIndex: 2,
+                                    width: "100%",
+                                    display: "flex",
+                                    justifyContent: "flex-start"
+                                }}
+                            >
+                                <Image
+                                    src="/images/manifesto-2.png"
+                                    alt="Women at computers"
+                                    width={580}
+                                    height={320}
+                                    style={{ width: "580px", height: "320px", borderRadius: 4 }}
+                                />
+                            </Box>
                         </Box>
                     </Box>
                 </Grid>

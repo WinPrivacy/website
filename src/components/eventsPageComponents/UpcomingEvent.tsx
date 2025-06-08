@@ -25,7 +25,8 @@ export const UpcomingEvent: React.FC<UpcomingEventProps> = ({
     <Box
         sx={{
             display: "flex",
-            alignItems: "flex-start",
+            flexDirection: { xs: "column", md: "row" },
+            alignItems: { xs: "stretch", md: "flex-start" },
             gap: 3,
             p: { xs: 2 },
             borderRadius: 2,
@@ -38,13 +39,14 @@ export const UpcomingEvent: React.FC<UpcomingEventProps> = ({
     >
         <Box
             sx={{
-                minWidth: 180,
-                width: 180,
-                height: 180,
+                minWidth: { xs: "100%", md: 180 },
+                width: { xs: "100%", md: 180 },
+                height: { xs: 180, md: 180 },
                 borderRadius: 1,
                 overflow: "hidden",
                 flexShrink: 0,
-                background: colors.darkerGray
+                background: colors.darkerGray,
+                mb: { xs: 2, md: 0 }
             }}
         >
             <Image

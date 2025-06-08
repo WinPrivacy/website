@@ -1,7 +1,6 @@
 export const videos = [
     {
-        url: "https://www.youtube.com/watch?v=ZqU4wU7PHzU",
-        image: "/images/rectangular-placeholder.png"
+        url: "https://www.youtube.com/watch?v=ZqU4wU7PHzU"
     },
     {
         url: "https://www.youtube.com/watch?v=2Vv-BfVoq4g",
