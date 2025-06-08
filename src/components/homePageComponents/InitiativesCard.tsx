@@ -1,9 +1,10 @@
 import React from "react"
 import { Box, Typography } from "@mui/material"
 import { colors } from "@/theme/colors"
+import Image from "next/image"
 
 interface InitiativesCardProps {
-    icon: React.ReactNode
+    icon: string
     title: string
     text: string
 }
@@ -29,7 +30,15 @@ export const InitiativesCard = ({ icon, title, text }: InitiativesCardProps) => 
                 }
             }}
         >
-            <Box mb={2}>{icon}</Box>
+            <Box mb={2}>
+                <Image
+                    src={icon}
+                    alt={title}
+                    width={48}
+                    height={48}
+                    style={{ width: 48, height: 48, borderRadius: 2 }}
+                />
+            </Box>
             <Typography variant="h5" component="div" gutterBottom sx={{ fontWeight: 800 }}>
                 {title}
             </Typography>

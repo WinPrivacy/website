@@ -4,7 +4,6 @@ import Grid from "@mui/material/Grid2"
 import { Box } from "@mui/material"
 
 // Placeholder icon component
-const PlaceholderIcon = () => <Box sx={{ width: 48, height: 48, bgcolor: "#222", borderRadius: 2 }} />
 
 export const InitiativesSection = () => {
     return (
@@ -19,14 +18,14 @@ export const InitiativesSection = () => {
                 </Grid>
                 <Grid size={{ xs: 12, lg: 4 }}>
                     <InitiativesCard
-                        icon={<PlaceholderIcon />}
+                        icon="/icons/sisterhood.svg"
                         title="Sisterhood"
                         text="We commission womxn-led research at the intersection of gender, cryptography, and privacy to ask the questions no one else is asking."
                     />
                 </Grid>
                 <Grid size={{ xs: 12, lg: 4 }}>
                     <InitiativesCard
-                        icon={<PlaceholderIcon />}
+                        icon={"/icons/scholarships.svg"}
                         title="Scholarships"
                         text="We fund womxn to travel, learn, speak, and build in privacy-focused spaces—removing financial barriers to participation."
                     />
@@ -34,14 +33,14 @@ export const InitiativesSection = () => {
                 {/* Second row: Research, Database, Inclusivity Training */}
                 <Grid size={{ xs: 12, lg: 3 }}>
                     <InitiativesCard
-                        icon={<PlaceholderIcon />}
+                        icon={"/icons/research.svg"}
                         title="Research"
                         text="We commission womxn-led research at the intersection of gender, cryptography, and privacy to ask the questions no one else is asking."
                     />
                 </Grid>
                 <Grid size={{ xs: 12, lg: 6 }}>
                     <InitiativesCard
-                        icon={<PlaceholderIcon />}
+                        icon={"/icons/databases.svg"}
                         title="Database"
                         text="Our community database helps surface and support underrepresented talent in privacy by making contributors visible, connected, and ready to be found."
                     />
@@ -49,7 +48,7 @@ export const InitiativesSection = () => {
                 <Grid size={{ xs: 12, lg: 3 }}>
                     <Box position="relative" height="100%">
                         <InitiativesCard
-                            icon={<PlaceholderIcon />}
+                            icon={"/icons/events-icon.svg"}
                             title="Inclusivity Training"
                             text="Grounded in research and real experience, our trainings help Web3 teams move beyond good intentions to build truly inclusive environments."
                         />
