@@ -29,7 +29,7 @@ export const RequestTrainingSection: React.FC = () => (
                 <Paragraf
                     title="Beyond Good Intentions"
                     text={
-                        "Wishing for diversity isn't enough—real inclusion takes design, learning, and structural change. Our inclusivity training helps Web3 teams move from 'we didn't know' to 'we know how to do better,' using research grounded in real experiences of womxn in Web3 spaces."
+                        "Wishing for diversity isn't enough-real inclusion takes design, learning, and structural change. Our inclusivity training helps Web3 teams move from 'we didn't know' to 'we know how to do better,' using research grounded in real experiences of womxn in Web3 spaces."
                     }
                 />
             </Grid>
@@ -37,7 +37,7 @@ export const RequestTrainingSection: React.FC = () => (
                 <Paragraf
                     title="Research-Driven, Community-Led"
                     text={
-                        "Our trainings are shaped by current research and built by a team of inclusion experts, HR professionals, Web3 builders, and security specialists. We believe inclusion isn't just ethical—it leads to stronger, safer, and more resilient organizations."
+                        "Our trainings are shaped by current research and built by a team of inclusion experts, HR professionals, Web3 builders, and security specialists. We believe inclusion isn't just ethical-it leads to stronger, safer, and more resilient organizations."
                     }
                 />
             </Grid>
@@ -47,7 +47,7 @@ export const RequestTrainingSection: React.FC = () => (
                 <SectionSubHeading
                     title="What We Offer"
                     text={
-                        "We're building the infrastructure for a more inclusive privacy movement—through research, mentorship, funding, visibility, and training led by and for womxn."
+                        "We're building the infrastructure for a more inclusive privacy movement-through research, mentorship, funding, visibility, and training led by and for womxn."
                     }
                 />
             </Grid>
@@ -78,7 +78,7 @@ export const RequestTrainingSection: React.FC = () => (
                 <StaticCard
                     icon="/icons/circle.svg"
                     title="Policy Development"
-                    text="We fund womxn to travel, learn, speak, and build in privacy-focused spaces—removing financial barriers to participation."
+                    text="We fund womxn to travel, learn, speak, and build in privacy-focused spaces-removing financial barriers to participation."
                 />
             </Grid>
             <Grid>

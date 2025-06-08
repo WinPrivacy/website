@@ -9,7 +9,7 @@ import { colors } from "@/theme/colors"
 const fundListContent = [
     {
         title: "Privacy is Local. Support Should Be Global.",
-        text: "Online communities are powerful—but there's something uniquely transformative about coming together in person to address privacy challenges shaped by local realities. That's why we're building a fund to support independent, community-led gatherings.",
+        text: "Online communities are powerful-but there's something uniquely transformative about coming together in person to address privacy challenges shaped by local realities. That's why we're building a fund to support independent, community-led gatherings.",
         image: "/images/placeholder.png"
     },
     {

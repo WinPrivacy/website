@@ -20,19 +20,19 @@ export const DataBaseSection: React.FC = () => (
             <Grid size={{ xs: 12, md: 4 }}>
                 <Paragraf
                     title="Join Our Database"
-                    text="Visibility is power—when you control it. Our database lets you choose how, when, and to whom your expertise is visible, helping dismantle the tired excuse that diverse voices 'just couldn't be found.'"
+                    text="Visibility is power-when you control it. Our database lets you choose how, when, and to whom your expertise is visible, helping dismantle the tired excuse that diverse voices 'just couldn't be found.'"
                 />
             </Grid>
             <Grid size={{ xs: 12, md: 4 }}>
                 <Paragraf
                     title="Speaker Profiles"
-                    text="Whether you want to be fully public or semi-private, our speaker listings connect you with conferences, meetups, and media committed to meaningful representation—not tokenism. You decide your visibility and comfort level."
+                    text="Whether you want to be fully public or semi-private, our speaker listings connect you with conferences, meetups, and media committed to meaningful representation-not tokenism. You decide your visibility and comfort level."
                 />
             </Grid>
             <Grid size={{ xs: 12, md: 4 }}>
                 <Paragraf
                     title="Skills Exchange"
-                    text="Need help or want to offer it? Our 'Looking for Help' and 'I Can Help With' tags match community members for mutual support—technical, strategic, or emotional. It's all built on reciprocity, not extraction."
+                    text="Need help or want to offer it? Our 'Looking for Help' and 'I Can Help With' tags match community members for mutual support-technical, strategic, or emotional. It's all built on reciprocity, not extraction."
                 />
             </Grid>
             <Grid size={{ xs: 12, md: 3 }} marginTop={4}>

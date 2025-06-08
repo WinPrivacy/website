@@ -23,7 +23,7 @@ export const Grassroots = () => (
             <SectionHeading title="Grassroots" text="" />
             <SectionSubHeading
                 title="From W3PN"
-                text={`Womxn in Web3 Privacy began as a grassroots initiative within Web3Privacy Now, a project dedicated to advancing the decentralized privacy ecosystem. While WPN maps the tools and protocols driving the future of private tech, we asked a more specific question: What if privacy was built with womxn in mind from the start?\nFrom that question grew a sister collective focused on research, care infrastructure, and creating spaces where privacy serves those most often overlooked—not as an add-on, but as the default.`}
+                text={`Womxn in Web3 Privacy began as a grassroots initiative within Web3Privacy Now, a project dedicated to advancing the decentralized privacy ecosystem. While WPN maps the tools and protocols driving the future of private tech, we asked a more specific question: What if privacy was built with womxn in mind from the start?\nFrom that question grew a sister collective focused on research, care infrastructure, and creating spaces where privacy serves those most often overlooked-not as an add-on, but as the default.`}
             />
         </Box>
         <Box

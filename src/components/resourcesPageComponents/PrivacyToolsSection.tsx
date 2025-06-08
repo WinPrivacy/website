@@ -6,7 +6,7 @@ import { colors } from "@/theme/colors"
 import Image from "next/image"
 import ReactMarkdown from "react-markdown"
 
-const text = `As a grassroots offshoot of **[Web3Privacy Now](https://web3privacy.xyz/)**, we focus on community, care, and inclusivity—while they've already done the heavy lifting in mapping the decentralized privacy ecosystem. From mixers to messaging, wallets to infrastructure, their site is the go-to hub for discovering tools that protect your rights and your data. Head over there to explore what's out there—we trust them, and so can you.`
+const text = `As a grassroots offshoot of **[Web3Privacy Now](https://web3privacy.xyz/)**, we focus on community, care, and inclusivity-while they've already done the heavy lifting in mapping the decentralized privacy ecosystem. From mixers to messaging, wallets to infrastructure, their site is the go-to hub for discovering tools that protect your rights and your data. Head over there to explore what's out there-we trust them, and so can you.`
 
 export const PrivacyToolsSection: React.FC = () => (
     <Box
