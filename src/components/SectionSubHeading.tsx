@@ -1,6 +1,7 @@
 "use client"
 import { Typography, Box, Link as MuiLink } from "@mui/material"
 import React from "react"
+import ReactMarkdown from "react-markdown"
 
 interface SectionHeadingProps {
     title: string
@@ -10,18 +11,29 @@ interface SectionHeadingProps {
 
 export const SectionSubHeading = ({ title, text, link }: SectionHeadingProps) => {
     return (
-        <Box mb={text ? 4 : 0} textAlign="left">
+        <Box mb={text ? 4 : 0} textAlign="left" boxSizing="border-box">
             <Typography variant="h4" gutterBottom textAlign="left">
                 {title}
             </Typography>
             {text && (
-                <Typography variant="body1" gutterBottom textAlign="left" paragraph>
-                    {text.split("\n").map((line, i) => (
-                        <React.Fragment key={i}>
-                            {line}
-                            {i < text.split("\n").length - 1 && <br />}
-                        </React.Fragment>
-                    ))}
+                <Typography variant="body1" gutterBottom textAlign="left">
+                    <ReactMarkdown
+                        components={{
+                            strong: ({ ...props }) => (
+                                <Typography variant="body1" fontWeight={700} component="span">
+                                    {props.children}
+                                </Typography>
+                            ),
+                            p: ({ ...props }) => (
+                                <Typography variant="body1" component="span">
+                                    {props.children}
+                                </Typography>
+                            ),
+                            br: () => <br />
+                        }}
+                    >
+                        {text}
+                    </ReactMarkdown>
                 </Typography>
             )}
             {link && (

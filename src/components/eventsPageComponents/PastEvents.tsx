@@ -46,8 +46,8 @@ export const PastEvents: React.FC<PastEventsProps> = ({ events = pastEvents }) =
                         display: "flex",
                         alignItems: "center",
                         justifyContent: "space-between",
-                        py: 2,
-                        px: 2,
+                        py: { xs: 1, md: 2 },
+                        px: { xs: 1, md: 2 },
                         borderRadius: 1,
                         background: hoveredIdx === idx ? colors.accentOrange : "transparent",
                         transition: "background 0.2s",
@@ -60,7 +60,7 @@ export const PastEvents: React.FC<PastEventsProps> = ({ events = pastEvents }) =
                     onMouseEnter={() => setHoveredIdx(idx)}
                     onMouseLeave={() => setHoveredIdx(null)}
                 >
-                    <Box sx={{ display: "flex", alignItems: "center", gap: 2 }}>
+                    <Box sx={{ display: "flex", alignItems: "center", gap: { md: 2 } }}>
                         <Typography
                             variant="body1"
                             sx={{
@@ -81,7 +81,7 @@ export const PastEvents: React.FC<PastEventsProps> = ({ events = pastEvents }) =
                             {event.title}
                         </Typography>
                     </Box>
-                    <Box sx={{ width: 48, display: "flex", justifyContent: "flex-end" }}>
+                    <Box sx={{ width: { xs: 38, md: 48 }, display: "flex", justifyContent: "flex-end" }}>
                         <IconButton
                             onClick={event.onArrowClick}
                             sx={{

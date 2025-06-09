@@ -17,7 +17,7 @@ export const MonthlyCallsSection: React.FC = () => (
             boxSizing: "border-box"
         }}
     >
-        <Grid container spacing={{ xs: 6 }} direction="column">
+        <Grid container spacing={{ xs: 4, md: 6 }} direction="column">
             <Grid>
                 <SectionHeading title="Monthly Calls" text="" />
             </Grid>
@@ -27,7 +27,7 @@ export const MonthlyCallsSection: React.FC = () => (
             <Grid>
                 <CommunityStructure />
             </Grid>
-            <Grid container spacing={4} columns={12}>
+            <Grid container spacing={4} columns={12} boxSizing="border-box">
                 <Grid size={{ xs: 12, md: 6 }}>
                     <SectionSubHeading
                         title="What Happens During Our Calls"

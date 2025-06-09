@@ -10,8 +10,8 @@ interface CircleTextProps {
 export const CircleText: React.FC<CircleTextProps> = ({ text }) => (
     <Box
         sx={{
-            width: 300,
-            height: 300,
+            width: { xs: 270, md: 300 },
+            height: { xs: 270, md: 300 },
             border: `1px solid #ffffff`,
             borderRadius: "50%",
             display: "flex",

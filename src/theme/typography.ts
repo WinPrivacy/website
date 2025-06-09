@@ -24,13 +24,21 @@ export const typography = {
         fontWeight: 700,
         fontSize: "48px",
         lineHeight: "60px",
-        color: colors.lightestGray
+        color: colors.lightestGray,
+
+        "@media (max-width: 768px)": {
+            fontSize: "40px",
+            lineHeight: "50px"
+        }
     },
     h4: {
         fontFamily: "Tektur, sans-serif",
         fontWeight: 700,
         fontSize: "28px",
-        color: colors.lighterGray
+        color: colors.lighterGray,
+        "@media (max-width: 768px)": {
+            fontSize: "20px"
+        }
     },
     h5: {
         fontFamily: "Cairo Play, sans-serif",
@@ -44,7 +52,11 @@ export const typography = {
         fontWeight: 400,
         fontSize: "18px",
         lineHeight: "26px",
-        color: colors.lightGray
+        color: colors.lightGray,
+        "@media (max-width: 768px)": {
+            fontSize: "16px",
+            lineHeight: "20px"
+        }
     },
     button: {
         fontFamily: "Cairo Play, sans-serif",
