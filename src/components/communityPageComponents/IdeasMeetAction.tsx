@@ -16,23 +16,23 @@ export const IdeasMeetAction: React.FC = () => (
                 />
             </Grid>
             <Grid size={{ xs: 12, md: 7 }} display="flex" flexDirection={{ xs: "column", md: "row" }} gap={4}>
-                <Box flex={1} display="flex" justifyContent="center">
+                <Box flex={1} display="flex" justifyContent="center" sx={{ maxWidth: { xs: 270, md: 350 } }}>
                     <Image
                         src="/images/meetup.png"
                         alt="Community meetup"
                         width={350}
                         height={350}
-                        style={{ width: "100%", height: "auto", maxWidth: 350, borderRadius: 4, objectFit: "cover" }}
+                        style={{ width: "100%", height: "auto", borderRadius: 4, objectFit: "cover" }}
                         priority
                     />
                 </Box>
-                <Box flex={1} display="flex" justifyContent="center">
+                <Box flex={1} display="flex" justifyContent="center" sx={{ maxWidth: { xs: 270, md: 350 } }}>
                     <Image
                         src="/images/meetup.png"
                         alt="Community meetup duplicate"
                         width={350}
                         height={350}
-                        style={{ width: "100%", height: "auto", maxWidth: 350, borderRadius: 4, objectFit: "cover" }}
+                        style={{ width: "100%", height: "auto", borderRadius: 4, objectFit: "cover" }}
                         priority
                     />
                 </Box>
