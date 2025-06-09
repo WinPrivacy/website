@@ -1,1 +1,11 @@
 @import "tailwindcss";
+
+.pattern-container {
+    display: grid;
+    width: 100vw;
+    height: 100vh;
+    grid-template-columns: repeat(auto-fit, minmax(8px, 1fr));
+    grid-auto-rows: 8px; /* 6px size + 2px padding */
+    gap: 2px;
+    background-color: black;
+}
