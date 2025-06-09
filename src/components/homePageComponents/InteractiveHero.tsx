@@ -5,10 +5,10 @@ import { useEffect } from "react"
 export default function InteractiveHero() {
     useEffect(() => {
         const shapes = ["circle", "square", "grid-circle", "grid-circle", "grid-circle", "grid-circle"]
-        const container = document.querySelector(".pattern-container")
+        const container = document.querySelector(".pattern-container") as HTMLElement | null
 
         // Create a shape (circle, square, or grid-circle)
-        function createShape(type, size) {
+        function createShape(type: string, size: number) {
             const shape = document.createElement("div")
             shape.classList.add(type)
 
@@ -45,7 +45,7 @@ export default function InteractiveHero() {
         }
 
         // Change a shape's type and temporarily turn it white
-        function changeShape(cell, size) {
+        function changeShape(cell: HTMLDivElement, size: number) {
             let newType
             do {
                 newType = shapes[Math.floor(Math.random() * shapes.length)]
@@ -59,7 +59,9 @@ export default function InteractiveHero() {
             if (newType === "circle" || newType === "square") {
                 newShape.style.backgroundColor = "white"
             } else {
-                Array.from(newShape.children).forEach((child) => (child.style.backgroundColor = "white"))
+                Array.from(newShape.children).forEach(
+                    (child) => ((child as HTMLElement).style.backgroundColor = "white")
+                )
             }
 
             setTimeout(
@@ -68,7 +70,7 @@ export default function InteractiveHero() {
                         newShape.style.backgroundColor = "#262626"
                     } else {
                         Array.from(newShape.children).forEach((child, index) => {
-                            child.style.backgroundColor = index % 2 === 0 ? "#262626" : "black"
+                            ;(child as HTMLElement).style.backgroundColor = index % 2 === 0 ? "#262626" : "black"
                         })
                     }
                 },
@@ -77,14 +79,15 @@ export default function InteractiveHero() {
         }
 
         // Random blinking logic
-        function startRandomBlinking(size) {
+        function startRandomBlinking(size: number) {
+            if (!container) return
             const cells = Array.from(container.querySelectorAll(".cell"))
             const activeBlinks = new Set()
 
-            function blinkCell(cell) {
+            function blinkCell(cell: unknown) {
                 if (activeBlinks.size < 8 && !activeBlinks.has(cell)) {
                     activeBlinks.add(cell)
-                    changeShape(cell, size)
+                    changeShape(cell as HTMLDivElement, size)
                     setTimeout(() => activeBlinks.delete(cell), Math.random() * 1200 + 800)
                 }
                 setTimeout(() => blinkCell(cell), Math.random() * 4200 + 800) // Blink interval: 0.8s to 5s
@@ -101,10 +104,12 @@ export default function InteractiveHero() {
             const columns = Math.floor(width / cellSize)
             const rows = Math.floor(height / cellSize)
 
-            container.style.gridTemplateColumns = `repeat(${columns}, ${cellSize}px)`
-            container.style.gridTemplateRows = `repeat(${rows}, ${cellSize}px)`
-            container.style.gap = "2px"
-            container.innerHTML = ""
+            if (!container) return
+
+            container!.style.gridTemplateColumns = `repeat(${columns}, ${cellSize}px)`
+            container!.style.gridTemplateRows = `repeat(${rows}, ${cellSize}px)`
+            container!.style.gap = "2px"
+            container!.innerHTML = ""
 
             for (let i = 0; i < columns * rows; i++) {
                 const cell = document.createElement("div")
