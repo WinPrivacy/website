@@ -10,20 +10,20 @@ export const metadata: Metadata = {
     title: "Women in Web3 Privacy",
     description: "Women in Web3 Privacy website.",
     icons: { icon: "/icon.svg", apple: "/icon.svg" },
-    metadataBase: new URL("https://website-kappa-eight-53.vercel.app/"),
+    metadataBase: new URL("https://winprivacy.org/"),
     openGraph: {
         type: "website",
-        url: "https://website-kappa-eight-53.vercel.app/",
+        url: "https://winprivacy.org/",
         title: "Women in Web3 Privacy",
         description: "Women in Web3 Privacy website.",
         siteName: "Women in Web3 Privacy",
         images: [
             {
-                url: "https://website-kappa-eight-53.vercel.app/social-media.png"
+                url: "https://winprivacy.org/social-media.png"
             }
         ]
     },
-    twitter: { card: "summary_large_image", images: "https://website-kappa-eight-53.vercel.app/social-media.png" }
+    twitter: { card: "summary_large_image", images: "https://winprivacy.org/social-media.png" }
 }
 
 export default function RootLayout({
