@@ -3,6 +3,7 @@ import React from "react"
 import { Box, Typography } from "@mui/material"
 import { colors } from "@/theme/colors"
 import { SectionHeading } from "@/components/SectionHeading"
+import Link from "next/link"
 
 export const Contacts = () => (
     <Box
@@ -20,7 +21,9 @@ export const Contacts = () => (
     >
         <SectionHeading title="Contact" text="" />
         <Typography variant="body1" sx={{ color: colors.lightestGray, fontSize: 18 }}>
-            womeninweb3privacy@proton.me
+            <Link href="mailto:womeninweb3privacy@proton.me" className="email-link">
+                womeninweb3privacy@proton.me
+            </Link>
         </Typography>
     </Box>
 )

@@ -9,3 +9,10 @@
     gap: 2px;
     background-color: black;
 }
+
+.email-link {
+    text-decoration: none;
+}
+.email-link:hover {
+    text-decoration: underline;
+}
