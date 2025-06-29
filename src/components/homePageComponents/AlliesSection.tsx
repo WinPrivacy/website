@@ -7,6 +7,7 @@ import { colors } from "@/theme/colors"
 import { allies as allAllies } from "@/components/data/allies"
 import Image from "next/image"
 import { Tooltip } from "@mui/material"
+import Link from "next/link"
 
 interface Ally {
     logo: string
@@ -29,7 +30,9 @@ export const AlliesSection: React.FC<AlliesProps> = ({ allies = allAllies }) => 
     >
         <SectionHeading title="Allies" text="Contributors make up our community, join us today!" />
         <Box sx={{ mt: 2, mb: 2 }}>
-            <TertiaryButton label="Become One" />
+            <Link href="https://tally.so/r/w5g1ev" target="_blank" rel="noopener noreferrer">
+                <TertiaryButton label="Become One" />
+            </Link>
         </Box>
         <Box
             sx={{

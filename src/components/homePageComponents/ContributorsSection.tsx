@@ -5,6 +5,7 @@ import { SectionHeading } from "@/components/SectionHeading"
 import { TertiaryButton } from "@/components/CustomButtons"
 import { colors } from "@/theme/colors"
 import { Contributors } from "../Contributors"
+import Link from "next/link"
 
 export const ContributorsSection: React.FC = () => (
     <Box
@@ -28,7 +29,9 @@ export const ContributorsSection: React.FC = () => (
             <Contributors />
         </Box>
         <Box sx={{ textAlign: "left", mt: 2 }}>
-            <TertiaryButton label="Become One" />
+            <Link href="https://lu.ma/user/winprivacy" target="_blank" rel="noopener noreferrer">
+                <TertiaryButton label="Join Next Onboarding Call" />
+            </Link>
         </Box>
     </Box>
 )
