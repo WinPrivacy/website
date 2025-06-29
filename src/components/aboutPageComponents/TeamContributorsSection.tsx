@@ -8,6 +8,7 @@ import { CoreContributors } from "./CoreContributors"
 import { SecondaryButton } from "@/components/CustomButtons"
 import { Contributors } from "../Contributors"
 import Grid from "@mui/material/Grid2"
+import Link from "next/link"
 
 export const TeamContributorsSection = () => {
     return (
@@ -42,7 +43,9 @@ export const TeamContributorsSection = () => {
             <Contributors />
 
             <Box mt={4}>
-                <SecondaryButton label="Become a contributor" />
+                <Link href="https://lu.ma/user/winprivacy" target="_blank" rel="noopener noreferrer">
+                    <SecondaryButton label="Become a contributor" />
+                </Link>
             </Box>
         </Box>
     )
