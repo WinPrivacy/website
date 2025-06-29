@@ -4,53 +4,61 @@ import { Box, Divider } from "@mui/material"
 import { colors } from "@/theme/colors"
 import { SectionHeading } from "@/components/SectionHeading"
 import { UpcomingEvent } from "./UpcomingEvent"
-import { events } from "@/components/data/events"
-
-interface Event {
-    image: string
-    title: string
-    date: string
-    description: string
-    buttonLabel: string
-    onButtonClick?: () => void
-    highlight?: boolean
-}
+import CircularProgress from "@mui/material/CircularProgress"
+import { LumaEvent } from "@/types/luma"
 
 interface UpcomingEventsSectionProps {
-    events?: Event[]
+    loading: boolean
+    error: string | null
+    events: LumaEvent[]
 }
 
-function getUpcomingEvents() {
-    const today = new Date()
-    return events.filter((event) => {
-        const [day, monthStr, year] = event.date.split(" ")
-        const month = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"].indexOf(
-            monthStr
-        )
-        const eventDate = new Date(Number(year), month, Number(day))
-        return eventDate >= new Date(today.getFullYear(), today.getMonth(), today.getDate())
+function formatDate(dateString: string) {
+    const date = new Date(dateString)
+    return date.toLocaleDateString(undefined, {
+        day: "2-digit",
+        month: "short",
+        year: "numeric"
     })
 }
 
-const upcomingEvents = getUpcomingEvents()
-
-export const UpcomingEventsSection: React.FC<UpcomingEventsSectionProps> = ({ events = upcomingEvents }) => (
-    <Box
-        sx={{
-            border: `1px solid ${colors.accentOrange}`,
-            borderRadius: 1,
-            px: { xs: 2 },
-            py: { xs: 4 }
-        }}
-    >
-        <SectionHeading title="Upcoming" text="" />
-        <Box mt={4}>
-            {events.map((event, idx) => (
-                <Box key={idx}>
-                    <UpcomingEvent {...event} />
-                    {idx < events.length - 1 && <Divider sx={{ borderColor: colors.mediumGray, my: 3 }} />}
-                </Box>
-            ))}
+export const UpcomingEventsSection: React.FC<UpcomingEventsSectionProps> = ({ loading, error, events }) => {
+    return (
+        <Box
+            sx={{
+                border: `1px solid ${colors.accentOrange}`,
+                borderRadius: 1,
+                px: { xs: 2 },
+                py: { xs: 4 }
+            }}
+        >
+            <SectionHeading title="Upcoming" text="" />
+            <Box mt={4}>
+                {loading ? (
+                    <Box display="flex" justifyContent="center" alignItems="center" minHeight={200}>
+                        <CircularProgress color="inherit" />
+                    </Box>
+                ) : error ? (
+                    <Box color="error.main" textAlign="center">
+                        {error}
+                    </Box>
+                ) : events.length === 0 ? (
+                    <Box textAlign="center">No upcoming events.</Box>
+                ) : (
+                    events.map((event, idx) => (
+                        <Box key={event.api_id || idx}>
+                            <UpcomingEvent
+                                image={event.event.cover_url}
+                                title={event.event.name}
+                                date={formatDate(event.start_at)}
+                                description={event.description || event.event.event_type}
+                                onButtonClick={() => window.open(`https://lu.ma/${event.event.url}`, "_blank")}
+                            />
+                            {idx < events.length - 1 && <Divider sx={{ borderColor: colors.mediumGray, my: 3 }} />}
+                        </Box>
+                    ))
+                )}
+            </Box>
         </Box>
-    </Box>
-)
+    )
+}

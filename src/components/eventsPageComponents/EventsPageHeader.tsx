@@ -3,6 +3,7 @@ import React from "react"
 import { Box } from "@mui/material"
 import Image from "next/image"
 import { colors } from "@/theme/colors"
+
 export const EventsPageHeader = () => {
     return (
         <Box px={{ xs: 2 }} py={{ xs: 3 }} sx={{ border: `1px solid ${colors.accentOrange}`, borderRadius: 1 }}>

@@ -84,23 +84,33 @@ const TertiaryButtonRoot = styled(Button)(() => ({
     },
     "&:hover": {
         color: colors.lightestGray,
-        backgroundColor: "transparent"
+        backgroundColor: colors.accentOrange
     },
     "&.Mui-disabled": {
         color: colors.mediumGray
     }
 }))
 
-const TertiaryButton = React.forwardRef<HTMLButtonElement, { label: string } & React.ComponentProps<typeof Button>>(
-    function TertiaryButton({ label, ...props }, ref) {
-        return (
-            <TertiaryButtonRoot ref={ref} endIcon={<ArrowForwardIcon />} {...props}>
-                <Typography variant="button" component="span">
-                    {label}
-                </Typography>
-            </TertiaryButtonRoot>
-        )
+const TertiaryButtonRootHighlight = styled(TertiaryButtonRoot)(() => ({
+    color: colors.lightestGray,
+    "&:hover": {
+        backgroundColor: colors.lightestGray,
+        color: colors.accentOrange
     }
-)
+}))
+
+const TertiaryButton = React.forwardRef<
+    HTMLButtonElement,
+    { label: string; highlight?: boolean } & React.ComponentProps<typeof Button>
+>(function TertiaryButton({ label, highlight, ...props }, ref) {
+    const Root = highlight ? TertiaryButtonRootHighlight : TertiaryButtonRoot
+    return (
+        <Root ref={ref} endIcon={<ArrowForwardIcon />} {...props}>
+            <Typography variant="button" component="span">
+                {label}
+            </Typography>
+        </Root>
+    )
+})
 
 export { PrimaryButton, SecondaryButton, TertiaryButton }

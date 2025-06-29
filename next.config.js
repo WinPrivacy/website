@@ -1,7 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
     images: {
-        domains: []
+        domains: ["upload.wikimedia.org", "randomuser.me", "images.lumacdn.com"]
     }
 }
 
