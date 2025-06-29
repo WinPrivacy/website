@@ -9,7 +9,6 @@ import { Box } from "@mui/material"
 export const metadata: Metadata = {
     title: "Women in Web3 Privacy",
     description: "Women in Web3 Privacy website.",
-    icons: { icon: "/icon.svg", apple: "/icon.svg" },
     metadataBase: new URL("https://winprivacy.org/"),
     openGraph: {
         type: "website",
@@ -33,6 +32,12 @@ export default function RootLayout({
 }>) {
     return (
         <html lang="en" suppressHydrationWarning>
+            <head>
+                {/* Light mode favicon */}
+                <link rel="icon" href="/icon-dark.svg" media="(prefers-color-scheme: light)" />
+                {/* Dark mode favicon */}
+                <link rel="icon" href="/icon.svg" media="(prefers-color-scheme: dark)" />
+            </head>
             <body suppressHydrationWarning className={`${tektur.className} ${cairoPlay.className} antialiased`}>
                 <ClientThemeProvider>
                     <Box
