@@ -4,6 +4,7 @@ import { PrimaryButton } from "@/components/CustomButtons"
 import { Box, Typography } from "@mui/material"
 import { colors } from "@/theme/colors"
 import InteractiveHero from "./InteractiveHero"
+import Link from "next/link"
 
 export default function HomePageHeader() {
     return (
@@ -54,9 +55,9 @@ export default function HomePageHeader() {
                 </Typography>
 
                 <Box display="flex" justifyContent="center" mt={2}>
-                    <PrimaryButton label="Join the Movement" />
-                    {/* <SecondaryButton label="Join the Movement" />
-            <TertiaryButton label="Become One" /> */}
+                    <Link href="https://t.me/womeninweb3privacy" target="_blank" rel="noopener noreferrer">
+                        <PrimaryButton label="Join the Movement" />
+                    </Link>
                 </Box>
             </Box>
         </Box>

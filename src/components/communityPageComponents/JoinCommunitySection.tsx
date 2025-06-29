@@ -5,6 +5,7 @@ import { SectionSubHeading } from "@/components/SectionSubHeading"
 import Paragraf from "@/components/Paragraf"
 import { PrimaryButton } from "@/components/CustomButtons"
 import { colors } from "@/theme/colors"
+import Link from "next/link"
 
 const JoinCommunitySection: React.FC = () => (
     <Box
@@ -34,7 +35,9 @@ const JoinCommunitySection: React.FC = () => (
                     }
                 />
                 <Box mt={4} width="100%" display="flex" justifyContent="flex-start">
-                    <PrimaryButton label="Join the Movement" />
+                    <Link href="https://t.me/womeninweb3privacy" target="_blank" rel="noopener noreferrer">
+                        <PrimaryButton label="Join the Movement" />
+                    </Link>
                 </Box>
             </Grid>
         </Grid>
