@@ -5,6 +5,7 @@ import Paragraf from "@/components/Paragraf"
 import { SecondaryButton } from "@/components/CustomButtons"
 import Grid from "@mui/material/Grid2"
 import { SectionSubHeading } from "../SectionSubHeading"
+import Link from "next/link"
 
 export const DataBaseSection: React.FC = () => (
     <Box
@@ -36,7 +37,9 @@ export const DataBaseSection: React.FC = () => (
                 />
             </Grid>
             <Grid size={{ xs: 12, md: 3 }} marginTop={4}>
-                <SecondaryButton label="Join now" fullWidth />
+                <Link href="https://tally.so/r/3xv8py" target="_blank" rel="noopener noreferrer">
+                    <SecondaryButton label="Join now" fullWidth />
+                </Link>
             </Grid>
         </Grid>
     </Box>
