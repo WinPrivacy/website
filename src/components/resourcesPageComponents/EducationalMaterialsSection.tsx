@@ -23,6 +23,7 @@ export const EducationalMaterialsSection: React.FC = () => {
                 background: "#111",
                 color: "#fff"
             }}
+            id="educational-materials"
         >
             <SectionHeading title="Educational materials" text="Browse our collection of articles" />
             <Grid container spacing={2} mt={2}>

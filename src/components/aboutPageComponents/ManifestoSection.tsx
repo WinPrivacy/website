@@ -18,6 +18,7 @@ export const ManifestoSection = () => {
                 py: { xs: 4 },
                 overflow: "hidden"
             }}
+            id="manifesto"
         >
             <SectionHeading title="Manifesto" text="" />
             <Grid container spacing={8} alignItems="stretch" mt={2}>

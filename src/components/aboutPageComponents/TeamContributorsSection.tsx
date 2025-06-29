@@ -19,6 +19,7 @@ export const TeamContributorsSection = () => {
                 py: { xs: 4 },
                 overflow: "hidden"
             }}
+            id="team-contributors"
         >
             <SectionHeading title="Team & Contributors" text="" />
             <Grid container mt={4}>

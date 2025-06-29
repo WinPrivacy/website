@@ -25,6 +25,7 @@ export const BlogSection: React.FC = () => (
             py: { xs: 4 },
             maxWidth: "100%"
         }}
+        id="blog"
     >
         <Grid container spacing={4}>
             <Grid size={12}>

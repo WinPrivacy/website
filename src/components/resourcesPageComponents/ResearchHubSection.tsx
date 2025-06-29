@@ -32,6 +32,7 @@ export const ResearchHubSection: React.FC = () => {
                 flexDirection: "column",
                 gap: 8
             }}
+            id="research-hub"
         >
             <Grid container spacing={4} alignItems="flex-start">
                 <Grid size={{ xs: 12, md: 3 }}>

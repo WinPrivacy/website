@@ -16,6 +16,7 @@ export const OurHistorySection = () => {
                 py: { xs: 4 },
                 overflow: "hidden"
             }}
+            id="our-history"
         >
             <Grid container spacing={{ xs: 3, md: 6 }} alignItems="stretch">
                 <Grid size={{ xs: 12, lg: 6 }} display="flex" alignItems="center" justifyContent="center">
