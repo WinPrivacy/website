@@ -140,8 +140,6 @@ export default function Footer() {
             </div>
             <div className="border-t border-[#3D3D3D] my-4" />
             <div className="flex flex-wrap space-x-2 items-center mt-6">
-                <a className="font-medium text-[#B5B5B5]">Privacy Policy</a>
-                <div className="h-5 border-l border-[#B5B5B5]" />
                 <div className="font-medium text-[#B5B5B5]">
                     Copyright © {new Date().getFullYear()} Womxn in Web3 Privacy
                 </div>
