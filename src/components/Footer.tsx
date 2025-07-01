@@ -3,7 +3,7 @@ import Image from "next/image"
 
 export default function Footer() {
     return (
-        <footer className="mt-20 mb-8 items-center justify-center space-x-5 text-[#B5B5B5] px-5">
+        <footer className="mt-30 mb-8 items-center justify-center space-x-5 text-[#B5B5B5] px-5">
             <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-8 mb-16 mx-auto w-fit md:w-full">
                 <div className="flex items-start">
                     <Image src="/icon.svg" alt="icon" width={71} height={38} />
