@@ -16,9 +16,9 @@ export const IdeasMeetAction: React.FC = () => (
                 />
             </Grid>
             <Grid size={{ xs: 12, md: 7 }} display="flex" flexDirection={{ xs: "column", md: "row" }} gap={4}>
-                <Box flex={1} display="flex" justifyContent="center" sx={{ maxWidth: { xs: 270, md: 350 } }}>
+                <Box flex={1} width="100%" display="flex" justifyContent="center">
                     <Image
-                        src="/images/meetup.png"
+                        src="/images/community-call-1.png"
                         alt="Community meetup"
                         width={350}
                         height={350}
@@ -26,9 +26,9 @@ export const IdeasMeetAction: React.FC = () => (
                         priority
                     />
                 </Box>
-                <Box flex={1} display="flex" justifyContent="center" sx={{ maxWidth: { xs: 270, md: 350 } }}>
+                <Box flex={1} width="100%" display="flex" justifyContent="center">
                     <Image
-                        src="/images/meetup.png"
+                        src="/images/community-call-1.png"
                         alt="Community meetup duplicate"
                         width={350}
                         height={350}
