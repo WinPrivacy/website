@@ -8,23 +8,23 @@ import { colors } from "@/theme/colors"
 
 const fundListContent = [
     {
-        title: "Privacy is Local. Support Should Be Global.",
-        text: "Online communities are powerful-but there's something uniquely transformative about coming together in person to address privacy challenges shaped by local realities. That's why we're building a fund to support independent, community-led gatherings.",
-        image: "/images/placeholder.png"
+        title: "Making Safety Standard at web3 Events",
+        text: "We believe care is infrastructure. The Safe Events Initiative is a modular system that layers consent, inclusion, and accountability onto existing gatherings - from hackathons to conferences.",
+        image: "/images/safe-events-initiative/safety-standard.png"
     },
     {
-        title: "A Fund Built on Trust",
-        text: "This initiative is still growing. We're fundraising from aligned sponsors who respect autonomy and won't try to steer the conversation. Every sponsor is vetted for integrity and disclosed to our community.",
-        image: "/images/placeholder.png"
+        title: "Privacy is Local. Safety Should Be Structured.",
+        text: "Online communities are powerful, but when we meet in person, power dynamics surface. This initiative supports community-led events by embedding safety protocols rooted in local realities, not one-size-fits-all checklists.",
+        image: "/images/safe-events-initiative/privacy-local.png"
     },
     {
-        title: "What We Support",
-        text: "From skillshares on secure communication during protests to workshops on privacy tools for journalists, this fund is flexible by design. We support gatherings that reflect your local needs, not someone else's template.",
-        image: "/images/placeholder.png"
+        title: "Built on Trust, Not Control",
+        text: "We partner only with aligned sponsors who respect community autonomy. No top-down agendas, no performative optics. Every partnership is vetted for integrity and transparency.",
+        image: "/images/safe-events-initiative/trust-not-control.png"
     }
 ]
 
-export const GlobalMeetFundSection: React.FC = () => (
+export const SafeEventsInitiativeSection: React.FC = () => (
     <Box
         sx={{
             border: `1px solid ${colors.accentOrange}`,
@@ -42,7 +42,7 @@ export const GlobalMeetFundSection: React.FC = () => (
                 mb: { xs: 4 }
             }}
         >
-            <SectionHeading title="Global Meetup Fund" text="" />
+            <SectionHeading title="Safe Events Initiative" text="" />
         </Box>
         <Grid container spacing={{ xs: 4 }} columns={12} alignItems="stretch" direction={{ xs: "column", md: "row" }}>
             <Grid size={{ xs: 12, md: 7 }}>

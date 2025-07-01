@@ -5,7 +5,7 @@ import { CommunityPageHeader } from "@/components/communityPageComponents/Commun
 import JoinCommunitySection from "@/components/communityPageComponents/JoinCommunitySection"
 import { MonthlyCallsSection } from "@/components/communityPageComponents/MonthlyCallsSection"
 import { SisterhoodInitiativesSection } from "@/components/communityPageComponents/SisterhoodInitiativesSection"
-import { GlobalMeetFundSection } from "@/components/communityPageComponents/GlobalMeetFundSection"
+import { SafeEventsInitiativeSection } from "@/components/communityPageComponents/SafeEventsInitiativeSection"
 import { HelpLineSection } from "@/components/communityPageComponents/HelpLineSection"
 export default function Community() {
     return (
@@ -21,7 +21,7 @@ export default function Community() {
             </Box>
             <MonthlyCallsSection />
             <SisterhoodInitiativesSection />
-            <GlobalMeetFundSection />
+            <SafeEventsInitiativeSection />
             <HelpLineSection />
         </Stack>
     )
