@@ -4,6 +4,7 @@ import { Box } from "@mui/material"
 import { colors } from "@/theme/colors"
 import { SectionHeading } from "@/components/SectionHeading"
 import { SectionSubHeading } from "@/components/SectionSubHeading"
+import Image from "next/image"
 
 export const Grassroots = () => (
     <Box
@@ -35,16 +36,18 @@ export const Grassroots = () => (
                 justifyContent: "center"
             }}
         >
-            <Box
-                sx={{
-                    width: 260,
-                    height: 260,
+            <Image
+                src="/images/w3pn.png"
+                alt="W3PN Logo"
+                width={260}
+                height={260}
+                style={{
                     borderRadius: "50%",
-                    background: colors.lightGray,
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center"
+                    objectFit: "cover",
+                    width: 260,
+                    height: 260
                 }}
+                priority
             />
         </Box>
     </Box>

@@ -4,6 +4,7 @@ import { Box, Typography } from "@mui/material"
 import { colors } from "@/theme/colors"
 import { SectionHeading } from "@/components/SectionHeading"
 import Link from "next/link"
+import Image from "next/image"
 
 export const Contacts = () => (
     <Box
@@ -25,5 +26,21 @@ export const Contacts = () => (
                 womeninweb3privacy@proton.me
             </Link>
         </Typography>
+        <Box mt={2} width="100%" display="flex" justifyContent="center">
+            <Image
+                src="/images/contact.png"
+                alt="Contact"
+                width={700}
+                height={560}
+                style={{
+                    width: "100%",
+                    height: "auto",
+                    borderRadius: 8,
+                    objectFit: "cover",
+                    maxWidth: 700
+                }}
+                priority
+            />
+        </Box>
     </Box>
 )

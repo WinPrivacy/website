@@ -20,9 +20,9 @@ export const ManifestoSection = () => {
             }}
             id="manifesto"
         >
-            <SectionHeading title="Manifesto" text="" />
-            <Grid container spacing={8} alignItems="stretch" mt={2}>
+            <Grid container spacing={8} alignItems="flex-start" mt={2}>
                 <Grid size={{ xs: 12, md: 6 }}>
+                    <SectionHeading title="Manifesto" text="" />
                     <SectionSubHeading
                         title="Reclaiming Our Space in Privacy's Narrative"
                         text={
@@ -38,59 +38,30 @@ export const ManifestoSection = () => {
                     />
                 </Grid>
                 <Grid size={{ xs: 12, md: 6 }}>
-                    <Box sx={{ position: { xs: "static", md: "relative" }, width: "100%", minHeight: 420 }}>
-                        <Box sx={{ display: { xs: "block", md: "none" } }}>
-                            <Image
-                                src="/images/manifesto-1.png"
-                                alt="Ada Lovelace"
-                                width={280}
-                                height={280}
-                                style={{ width: "100%", height: "auto", borderRadius: 4, marginBottom: 16 }}
-                            />
-                            <Image
-                                src="/images/manifesto-2.png"
-                                alt="Women at computers"
-                                width={290}
-                                height={160}
-                                style={{ width: "100%", height: "auto", borderRadius: 4 }}
-                            />
-                        </Box>
-                        <Box sx={{ display: { xs: "none", md: "block" } }}>
-                            <Image
-                                src="/images/manifesto-1.png"
-                                alt="Ada Lovelace"
-                                width={560}
-                                height={560}
-                                style={{
-                                    width: "100%",
-                                    maxWidth: 560,
-                                    height: "auto",
-                                    maxHeight: 560,
-                                    borderRadius: 4,
-                                    position: "relative",
-                                    zIndex: 1
-                                }}
-                            />
-                            <Box
-                                sx={{
-                                    position: "absolute",
-                                    left: 40,
-                                    bottom: -180,
-                                    zIndex: 2,
-                                    width: "100%",
-                                    display: "flex",
-                                    justifyContent: "flex-start"
-                                }}
-                            >
-                                <Image
-                                    src="/images/manifesto-2.png"
-                                    alt="Women at computers"
-                                    width={580}
-                                    height={320}
-                                    style={{ width: "580px", height: "320px", borderRadius: 4 }}
-                                />
-                            </Box>
-                        </Box>
+                    <Box
+                        sx={{
+                            position: "relative",
+                            width: "100%",
+                            minHeight: 420,
+                            display: "flex",
+                            alignItems: "flex-start",
+                            justifyContent: "center"
+                        }}
+                    >
+                        <Image
+                            src="/images/manifesto.png"
+                            alt="Women in Web3 Privacy Manifesto"
+                            width={700}
+                            height={560}
+                            style={{
+                                width: "100%",
+                                height: "auto",
+                                borderRadius: 8,
+                                objectFit: "cover",
+                                maxWidth: 700
+                            }}
+                            priority
+                        />
                     </Box>
                 </Grid>
             </Grid>
