@@ -34,12 +34,6 @@ export default function Footer() {
                         <Link href="https://tally.so/r/wLNX8J" className="font-medium hover:text-[#EA5600] w-max">
                             Sisterhood Initiative
                         </Link>
-                        <Link href="/" className="font-medium hover:text-[#EA5600] w-max">
-                            Global Meetup Fund
-                        </Link>
-                        <Link href="/" className="font-medium hover:text-[#EA5600] w-max">
-                            Help Line (Beta)
-                        </Link>
                         <Link href="/events" className="font-medium hover:text-[#EA5600] w-max">
                             Events
                         </Link>
@@ -68,7 +62,7 @@ export default function Footer() {
                 <div className="flex flex-col space-y-3">
                     <div>Get Involved</div>
                     <div className="flex flex-col space-y-3">
-                        <Link href="https://lu.ma/user/winprivacy" className="font-medium hover:text-[#EA5600] w-max">
+                        <Link href="/getInvolved" className="font-medium hover:text-[#EA5600] w-max">
                             Become a Contributor
                         </Link>
                         <Link href="https://tally.so/r/w5g1ev" className="font-medium hover:text-[#EA5600] w-max">
@@ -76,9 +70,6 @@ export default function Footer() {
                         </Link>
                         <Link href="https://tally.so/r/3xv8py" className="font-medium hover:text-[#EA5600] w-max">
                             Join the Database
-                        </Link>
-                        <Link href="/" className="font-medium hover:text-[#EA5600] w-max">
-                            Contribute Your Skills
                         </Link>
                     </div>
                     <div className="flex space-x-2 mt-2">
