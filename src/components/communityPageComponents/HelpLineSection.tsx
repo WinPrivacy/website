@@ -4,6 +4,7 @@ import { SectionHeading } from "@/components/SectionHeading"
 import { SectionSubHeading } from "@/components/SectionSubHeading"
 import { TertiaryButton } from "@/components/CustomButtons"
 import { colors } from "@/theme/colors"
+import Link from "next/link"
 
 export const HelpLineSection: React.FC = () => (
     <Box
@@ -24,7 +25,11 @@ export const HelpLineSection: React.FC = () => (
             }
         />
         <Box mt={3}>
-            <TertiaryButton label="Reach Out" />
+            <Link href="mailto:womeninweb3privacy@proton.me" passHref legacyBehavior>
+                <a style={{ textDecoration: "none", width: "100%", display: "block" }}>
+                    <TertiaryButton label="Reach Out" />
+                </a>
+            </Link>
         </Box>
     </Box>
 )
