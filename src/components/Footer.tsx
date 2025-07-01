@@ -59,13 +59,10 @@ export default function Footer() {
                             Blog
                         </Link>
                         <Link
-                            href="/resources#educational-materials"
+                            href="/resources#privacy-tools-education"
                             className="font-medium hover:text-[#EA5600] w-max"
                         >
-                            Educational Materials
-                        </Link>
-                        <Link href="/resources#privacy-tools" className="font-medium hover:text-[#EA5600] w-max">
-                            Privacy Tools
+                            Privacy Tools + Education
                         </Link>
                     </div>
                 </div>

@@ -86,7 +86,7 @@ export const BlogCard: React.FC<BlogCardProps> = ({ image, title, subtitle, date
     }
 
     return (
-        <Link href={url} style={{ textDecoration: "none" }}>
+        <Link href={url} style={{ textDecoration: "none" }} target="_blank" rel="noopener noreferrer">
             {cardContent}
         </Link>
     )
