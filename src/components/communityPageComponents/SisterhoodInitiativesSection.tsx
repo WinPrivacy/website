@@ -33,11 +33,20 @@ export const SisterhoodInitiativesSection: React.FC = () => (
             </Grid>
             <Grid size={{ xs: 12, md: 5 }} display="flex" justifyContent="center" alignItems="center">
                 <Image
-                    src="/images/placeholder.png"
-                    alt="Sisterhood placeholder"
-                    width={260}
-                    height={260}
-                    style={{ width: 260, height: 260, borderRadius: "50%", objectFit: "cover" }}
+                    src="/images/sisterhood.png"
+                    alt="Sisterhood"
+                    width={800}
+                    height={600}
+                    style={{
+                        width: "100%",
+                        height: "auto",
+                        maxWidth: "100%",
+                        borderRadius: 32,
+                        objectFit: "cover",
+                        display: "block"
+                    }}
+                    sizes="(max-width: 900px) 100vw, 500px"
+                    priority
                 />
             </Grid>
         </Grid>
