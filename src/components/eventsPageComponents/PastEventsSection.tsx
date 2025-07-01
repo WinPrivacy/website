@@ -6,6 +6,7 @@ import { SectionHeading } from "@/components/SectionHeading"
 import { PastEvents } from "./PastEvents"
 import Link from "next/link"
 import { LumaEvent } from "@/types/luma"
+import { TertiaryButton } from "@/components/CustomButtons"
 
 interface PastEventsSectionProps {
     loading: boolean
@@ -34,7 +35,7 @@ export const PastEventsSection: React.FC<PastEventsSectionProps> = ({ loading, e
                 style={{ color: colors.accentOrange, fontWeight: 600 }}
                 className="see-all-link"
             >
-                See all
+                <TertiaryButton label="See all" />
             </Link>
         </Box>
     </Box>
