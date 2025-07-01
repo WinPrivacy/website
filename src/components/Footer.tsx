@@ -28,10 +28,20 @@ export default function Footer() {
                 <div className="flex flex-col space-y-3">
                     <div>Community</div>
                     <div className="flex flex-col space-y-3">
-                        <Link href="https://lu.ma/user/winprivacy" className="font-medium hover:text-[#EA5600] w-max">
+                        <Link
+                            href="https://lu.ma/user/winprivacy"
+                            className="font-medium hover:text-[#EA5600] w-max"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
                             Monthly Call
                         </Link>
-                        <Link href="https://tally.so/r/wLNX8J" className="font-medium hover:text-[#EA5600] w-max">
+                        <Link
+                            href="https://tally.so/r/wLNX8J"
+                            className="font-medium hover:text-[#EA5600] w-max"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
                             Sisterhood Initiative
                         </Link>
                         <Link href="/events" className="font-medium hover:text-[#EA5600] w-max">
@@ -65,10 +75,20 @@ export default function Footer() {
                         <Link href="/getInvolved" className="font-medium hover:text-[#EA5600] w-max">
                             Become a Contributor
                         </Link>
-                        <Link href="https://tally.so/r/w5g1ev" className="font-medium hover:text-[#EA5600] w-max">
+                        <Link
+                            href="https://tally.so/r/w5g1ev"
+                            className="font-medium hover:text-[#EA5600] w-max"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
                             Become a Sponsor
                         </Link>
-                        <Link href="https://tally.so/r/3xv8py" className="font-medium hover:text-[#EA5600] w-max">
+                        <Link
+                            href="https://tally.so/r/3xv8py"
+                            className="font-medium hover:text-[#EA5600] w-max"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
                             Join the Database
                         </Link>
                     </div>
@@ -76,19 +96,36 @@ export default function Footer() {
                         <Link href="mailto:womeninweb3privacy@proton.me" className="hover:text-white">
                             <Image src="/icons/email.svg" alt="logo" width={30} height={30} />
                         </Link>
-                        <Link href="https://x.com/winprivacy" className="hover:text-white">
+                        <Link
+                            href="https://x.com/winprivacy"
+                            className="hover:text-white"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
                             <Image src="/icons/x.svg" alt="logo" width={30} height={30} />
                         </Link>
                         <Link
                             href="https://www.linkedin.com/company/women-in-web3privacy/"
                             className="hover:text-white"
+                            target="_blank"
+                            rel="noopener noreferrer"
                         >
                             <Image src="/icons/linkedin.svg" alt="logo" width={30} height={30} />
                         </Link>
-                        <Link href="https://www.youtube.com/@Womeninweb3Privacy" className="hover:text-white">
+                        <Link
+                            href="https://www.youtube.com/@Womeninweb3Privacy"
+                            className="hover:text-white"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
                             <Image src="/icons/youtube.svg" alt="logo" width={30} height={30} />
                         </Link>
-                        <Link href="https://t.me/womeninweb3privacy" className="hover:text-white">
+                        <Link
+                            href="https://t.me/womeninweb3privacy"
+                            className="hover:text-white"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
                             <Image src="/icons/telegram.svg" alt="logo" width={30} height={30} />
                         </Link>
                     </div>
