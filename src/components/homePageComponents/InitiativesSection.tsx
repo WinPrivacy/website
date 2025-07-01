@@ -13,7 +13,7 @@ export const InitiativesSection = () => {
                     <SectionSubHeading
                         title="Our initiatives"
                         text="We're building the infrastructure for a more inclusive privacy movement-through research, mentorship, funding, visibility, and training led by and for womxn."
-                        link={{ href: "#", label: "Learn more link" }}
+                        link={{ href: "/getInvolved", label: "Learn more" }}
                     />
                 </Grid>
                 <Grid size={{ xs: 12, lg: 4 }}>
