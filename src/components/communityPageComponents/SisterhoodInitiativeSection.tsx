@@ -8,7 +8,7 @@ import { colors } from "@/theme/colors"
 import Image from "next/image"
 import Link from "next/link"
 
-export const SisterhoodInitiativesSection: React.FC = () => (
+export const SisterhoodInitiativeSection: React.FC = () => (
     <Box
         sx={{
             border: `1px solid ${colors.accentOrange}`,

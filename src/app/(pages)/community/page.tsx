@@ -4,7 +4,7 @@ import { Box } from "@mui/material"
 import { CommunityPageHeader } from "@/components/communityPageComponents/CommunityPageHeader"
 import JoinCommunitySection from "@/components/communityPageComponents/JoinCommunitySection"
 import { MonthlyCallsSection } from "@/components/communityPageComponents/MonthlyCallsSection"
-import { SisterhoodInitiativesSection } from "@/components/communityPageComponents/SisterhoodInitiativesSection"
+import { SisterhoodInitiativeSection } from "@/components/communityPageComponents/SisterhoodInitiativeSection"
 import { SafeEventsInitiativeSection } from "@/components/communityPageComponents/SafeEventsInitiativeSection"
 import { HelpLineSection } from "@/components/communityPageComponents/HelpLineSection"
 export default function Community() {
@@ -20,7 +20,7 @@ export default function Community() {
                 </Grid>
             </Box>
             <MonthlyCallsSection />
-            <SisterhoodInitiativesSection />
+            <SisterhoodInitiativeSection />
             <SafeEventsInitiativeSection />
             <HelpLineSection />
         </Stack>
