@@ -127,6 +127,14 @@ export default function Footer() {
                         >
                             <Image src="/icons/telegram.svg" alt="logo" width={30} height={30} />
                         </Link>
+                        <Link
+                            href="https://github.com/WinPrivacy"
+                            className="hover:text-white"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            <Image src="/icons/github.svg" alt="logo" width={30} height={30} />
+                        </Link>
                     </div>
                 </div>
             </div>
