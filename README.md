@@ -50,26 +50,22 @@ public/
 
 1. **Install dependencies:**
 
-   ```bash
-   yarn install
-   # or
-   npm install
-   ```
+    ```bash
+    yarn install
+    ```
 
 2. **Run the development server:**
 
-   ```bash
-   yarn dev
-   # or
-   npm run dev
-   ```
+    ```bash
+    yarn dev
+    ```
 
-   Open [http://localhost:3000](http://localhost:3000) to view the site.
+    Open [http://localhost:3000](http://localhost:3000) to view the site.
 
 3. **Edit pages/components:**
-   - Main pages: `src/app/(pages)/`
-   - Components: `src/components/`
-   - Events API: `src/app/api/luma-events/route.ts`
+    - Main pages: `src/app/(pages)/`
+    - Components: `src/components/`
+    - Events API: `src/app/api/luma-events/route.ts`
 
 ## Deployment
 
@@ -78,6 +74,7 @@ Deploy easily on [Vercel](https://vercel.com/) or any platform supporting Next.j
 ## Contributing
 
 Contributions are welcome! Please:
+
 - Use consistent code style (TypeScript, React, MUI)
 - Keep types in `src/types/` and avoid duplication
 - Ensure UI/UX is accessible and responsive
