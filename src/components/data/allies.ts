@@ -47,6 +47,6 @@ export const allies = [
     {
         logo: "/allies/allem.svg",
         name: "Allem",
-        link: "https://www.allem.io/"
+        link: "https://www.allem.ai/"
     }
 ]
