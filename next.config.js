@@ -1,7 +1,20 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
     images: {
-        domains: ["upload.wikimedia.org", "randomuser.me", "images.lumacdn.com"]
+        remotePatterns: [
+            {
+                protocol: "https",
+                hostname: "upload.wikimedia.org"
+            },
+            {
+                protocol: "https",
+                hostname: "randomuser.me"
+            },
+            {
+                protocol: "https",
+                hostname: "images.lumacdn.com"
+            }
+        ]
     }
 }
 
