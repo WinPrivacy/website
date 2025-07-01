@@ -51,7 +51,7 @@ export const ResearchHubSection: React.FC = () => {
             <Grid container spacing={4} justifyContent="space-between" alignItems="flex-start">
                 <Grid size={{ xs: 12, sm: 4 }}>
                     <Image
-                        src="/images/rectangular-placeholder.png"
+                        src="/images/research-hub/research-hub-1.png"
                         alt="Research placeholder"
                         width={430}
                         height={380}
@@ -65,7 +65,7 @@ export const ResearchHubSection: React.FC = () => {
                 </Grid>
                 <Grid size={{ xs: 12, sm: 4 }}>
                     <Image
-                        src="/images/rectangular-placeholder.png"
+                        src="/images/research-hub/research-hub-2.png"
                         alt="Research placeholder"
                         width={430}
                         height={380}
@@ -79,7 +79,7 @@ export const ResearchHubSection: React.FC = () => {
                 </Grid>
                 <Grid size={{ xs: 12, sm: 4 }}>
                     <Image
-                        src="/images/rectangular-placeholder.png"
+                        src="/images/research-hub/research-hub-3.png"
                         alt="Research placeholder"
                         width={430}
                         height={380}
