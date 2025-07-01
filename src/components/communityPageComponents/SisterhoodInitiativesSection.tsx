@@ -6,6 +6,7 @@ import Paragraf from "@/components/Paragraf"
 import { TertiaryButton } from "@/components/CustomButtons"
 import { colors } from "@/theme/colors"
 import Image from "next/image"
+import Link from "next/link"
 
 export const SisterhoodInitiativesSection: React.FC = () => (
     <Box
@@ -28,7 +29,15 @@ export const SisterhoodInitiativesSection: React.FC = () => (
                     }
                 />
                 <Box mt={3}>
-                    <TertiaryButton label="Become One" />
+                    <Link href="https://tally.so/r/wLNX8J" passHref legacyBehavior>
+                        <a
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            style={{ textDecoration: "none", width: "100%", display: "block" }}
+                        >
+                            <TertiaryButton label="Become One" />
+                        </a>
+                    </Link>
                 </Box>
             </Grid>
             <Grid size={{ xs: 12, md: 5 }} display="flex" justifyContent="center" alignItems="center">
