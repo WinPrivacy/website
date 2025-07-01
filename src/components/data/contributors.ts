@@ -40,11 +40,6 @@ export const contributors = [
         link: ""
     },
     {
-        image: "/contributors/unknown.png",
-        name: "",
-        link: ""
-    },
-    {
         image: "/contributors/project-policy.png",
         name: "Elena Japundžić",
         link: "https://project-policy.com"
