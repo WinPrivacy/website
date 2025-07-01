@@ -2,10 +2,7 @@ import React from "react"
 import Box from "@mui/material/Box"
 import Grid from "@mui/material/Grid2"
 import { SectionHeading } from "@/components/SectionHeading"
-import { SectionSubHeading } from "@/components/SectionSubHeading"
 import Paragraf from "@/components/Paragraf"
-import StaticCard from "@/components/StaticCard"
-import { TertiaryButton } from "@/components/CustomButtons"
 import { colors } from "@/theme/colors"
 
 export const RequestTrainingSection: React.FC = () => (
