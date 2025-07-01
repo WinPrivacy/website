@@ -52,16 +52,12 @@ public/
 
    ```bash
    yarn install
-   # or
-   npm install
    ```
 
 2. **Run the development server:**
 
    ```bash
    yarn dev
-   # or
-   npm run dev
    ```
 
    Open [http://localhost:3000](http://localhost:3000) to view the site.
