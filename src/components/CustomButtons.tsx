@@ -14,6 +14,7 @@ const PrimaryButtonRoot = styled(Button)(() => ({
     borderRadius: 10,
     paddingLeft: 32,
     paddingRight: 32,
+    height: 60,
     "& .MuiTypography-root": {
         textTransform: "none !important"
     },
@@ -30,7 +31,7 @@ const PrimaryButtonRoot = styled(Button)(() => ({
 function PrimaryButton({ label, ...props }: { label: string } & React.ComponentProps<typeof Button>) {
     return (
         <PrimaryButtonRoot {...props}>
-            <Typography variant="button" component="span">
+            <Typography variant="button" component="span" sx={{ fontWeight: 700 }}>
                 {label}
             </Typography>
         </PrimaryButtonRoot>
@@ -63,7 +64,7 @@ const SecondaryButtonRoot = styled(Button)(() => ({
 function SecondaryButton({ label, ...props }: { label: string } & React.ComponentProps<typeof Button>) {
     return (
         <SecondaryButtonRoot {...props}>
-            <Typography variant="button" component="span">
+            <Typography variant="button" component="span" sx={{ fontWeight: 700 }}>
                 {label}
             </Typography>
         </SecondaryButtonRoot>
@@ -79,12 +80,18 @@ const TertiaryButtonRoot = styled(Button)(() => ({
     padding: 0,
     paddingLeft: 16,
     paddingRight: 16,
+    transition: "color 0.2s ease-in-out",
     "& .MuiTypography-root": {
         textTransform: "none !important"
     },
+    "& .MuiButton-endIcon": {
+        transition: "transform 0.2s cubic-bezier(0.4,0,0.2,1)"
+    },
+    "&:hover .MuiButton-endIcon": {
+        transform: "translateX(4px)"
+    },
     "&:hover": {
-        color: colors.lightestGray,
-        backgroundColor: colors.accentOrange
+        color: colors.lightestGray
     },
     "&.Mui-disabled": {
         color: colors.mediumGray
@@ -106,7 +113,7 @@ const TertiaryButton = React.forwardRef<
     const Root = highlight ? TertiaryButtonRootHighlight : TertiaryButtonRoot
     return (
         <Root ref={ref} endIcon={<ArrowForwardIcon />} {...props}>
-            <Typography variant="button" component="span">
+            <Typography variant="button" component="span" sx={{ fontWeight: 700 }}>
                 {label}
             </Typography>
         </Root>

@@ -29,7 +29,7 @@ export const AlliesSection: React.FC<AlliesProps> = ({ allies = allAllies }) => 
         }}
     >
         <SectionHeading title="Allies" text="Contributors make up our community, join us today!" />
-        <Box sx={{ mt: 2, mb: 2 }}>
+        <Box sx={{ mt: 2, mb: 4 }}>
             <Link href="https://tally.so/r/w5g1ev" target="_blank" rel="noopener noreferrer">
                 <TertiaryButton label="Become One" />
             </Link>

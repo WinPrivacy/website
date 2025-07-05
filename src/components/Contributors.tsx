@@ -19,8 +19,7 @@ export const Contributors: React.FC<ContributorsProps> = ({ contributors = allCo
         sx={{
             display: "flex",
             flexWrap: "wrap",
-            gap: 1.5,
-            mb: 4
+            gap: 1.5
         }}
     >
         {contributors.map((contributor, idx) => {
