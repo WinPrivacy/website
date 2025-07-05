@@ -18,6 +18,7 @@ export const SisterhoodInitiativeSection: React.FC = () => (
             width: "100%",
             boxSizing: "border-box"
         }}
+        id="sisterhood"
     >
         <Grid container alignItems="center" spacing={4} columns={12} direction={{ xs: "column", md: "row" }}>
             <Grid size={{ xs: 12, md: 7 }}>

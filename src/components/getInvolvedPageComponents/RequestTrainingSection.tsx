@@ -14,6 +14,7 @@ export const RequestTrainingSection: React.FC = () => (
             py: { xs: 4 },
             width: "100%"
         }}
+        id="inclusivity-training"
     >
         <Grid container spacing={4} direction={{ xs: "column", md: "row" }}>
             <Grid size={{ xs: 12, md: 6 }}>

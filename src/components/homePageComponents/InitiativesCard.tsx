@@ -2,15 +2,17 @@ import React from "react"
 import { Box, Typography } from "@mui/material"
 import { colors } from "@/theme/colors"
 import Image from "next/image"
+import Link from "next/link"
 
 interface InitiativesCardProps {
     icon: string
     title: string
     text: string
+    href?: string
 }
 
-export const InitiativesCard = ({ icon, title, text }: InitiativesCardProps) => {
-    return (
+export const InitiativesCard = ({ icon, title, text, href }: InitiativesCardProps) => {
+    const CardContent = (
         <Box
             sx={{
                 flex: 1,
@@ -24,10 +26,13 @@ export const InitiativesCard = ({ icon, title, text }: InitiativesCardProps) => 
                 gap: 2,
                 minHeight: 180,
                 transition: "background 0.2s",
-                "&:hover": {
-                    backgroundColor: colors.darkGray,
-                    borderColor: colors.lightGray
-                }
+                cursor: href ? "pointer" : undefined,
+                "&:hover": href
+                    ? {
+                          backgroundColor: colors.darkGray,
+                          borderColor: colors.lightGray
+                      }
+                    : {}
             }}
         >
             <Box mb={2}>
@@ -46,5 +51,12 @@ export const InitiativesCard = ({ icon, title, text }: InitiativesCardProps) => 
                 {text}
             </Typography>
         </Box>
+    )
+    return href ? (
+        <Link href={href} style={{ textDecoration: "none" }}>
+            {CardContent}
+        </Link>
+    ) : (
+        CardContent
     )
 }

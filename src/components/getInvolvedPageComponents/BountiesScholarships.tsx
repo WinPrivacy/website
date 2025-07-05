@@ -16,6 +16,7 @@ export const Bounties: React.FC = () => (
             flexDirection: "column",
             justifyContent: "space-between"
         }}
+        id="bounties"
     >
         <SectionSubHeading
             title={"Apply for Research Bounties"}
@@ -50,6 +51,7 @@ export const Scholarships: React.FC = () => (
             flexDirection: "column",
             justifyContent: "space-between"
         }}
+        id="scholarships"
     >
         <SectionSubHeading
             title={"Scholarships to Open Doors"}

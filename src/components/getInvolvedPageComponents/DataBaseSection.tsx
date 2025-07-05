@@ -15,6 +15,7 @@ export const DataBaseSection: React.FC = () => (
             px: { xs: 2 },
             py: { xs: 4 }
         }}
+        id="database"
     >
         <SectionSubHeading title="Join Our Database" text="" />
         <Grid container alignItems="stretch" columnSpacing={4}>
