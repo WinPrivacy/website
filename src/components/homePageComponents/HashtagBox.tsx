@@ -15,7 +15,6 @@ const StyledBox = styled(Box)({
     fontWeight: 400,
     fontSize: 16,
     lineHeight: "22px",
-    cursor: "pointer",
     margin: "4px 8px 4px 0",
     userSelect: "none",
     "&:hover": {
