@@ -3,8 +3,10 @@ import React from "react"
 import { Box } from "@mui/material"
 import Image from "next/image"
 import { colors } from "@/theme/colors"
+import { useHeaderImageScale } from "../pageHeaderUtils"
 
 export const EventsPageHeader = () => {
+    const scale = useHeaderImageScale()
     return (
         <Box
             sx={{
@@ -21,7 +23,7 @@ export const EventsPageHeader = () => {
                 src="/headers/events.svg"
                 alt="Events Page Header"
                 height={0}
-                width={259}
+                width={259 * scale}
                 style={{ height: "100%", objectFit: "contain" }}
             />
         </Box>

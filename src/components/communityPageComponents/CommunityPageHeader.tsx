@@ -3,7 +3,10 @@ import React from "react"
 import { Box } from "@mui/material"
 import Image from "next/image"
 import { colors } from "@/theme/colors"
+import { useHeaderImageScale } from "../pageHeaderUtils"
+
 export const CommunityPageHeader = () => {
+    const scale = useHeaderImageScale()
     return (
         <Box
             sx={{
@@ -20,7 +23,7 @@ export const CommunityPageHeader = () => {
                 src="/headers/community.svg"
                 alt="Community Page Header"
                 height={0}
-                width={428}
+                width={428 * scale}
                 style={{ height: "100%", objectFit: "contain" }}
             />
         </Box>
