@@ -75,7 +75,7 @@ Deploy easily on [Vercel](https://vercel.com/) or any platform supporting Next.j
 
 Contributions are welcome! Please:
 
-- Us consistent code style (TypeScript, React, MUI)
+- Use consistent code style (TypeScript, React, MUI)
 - Keep types in `src/types/` and avoid duplication
 - Ensure UI/UX is accessible and responsive
 - Open a pull request with a clear description
