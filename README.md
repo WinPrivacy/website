@@ -71,7 +71,7 @@ public/
 
 Deploy easily on [Vercel](https://vercel.com/) or any platform supporting Next.js 13+ (app directory).
 
-## Contributing
+## Contributin
 
 Contributions are welcome! Please:
 
