@@ -8,13 +8,13 @@ import Image from "next/image"
 const contacts = [
     {
         icon: "/icons/x-social-media-white-icon.svg",
-        label: "@web3privacy",
-        link: "https://twitter.com/web3privacy"
+        label: "@winprivacy",
+        link: "https://twitter.com/winprivacy"
     },
     {
         icon: "/icons/telegram-white-icon.svg",
         label: "Telegram",
-        link: "https://t.me/web3privacy"
+        link: "https://t.me/womeninweb3privacy"
     }
 ]
 
